@@ -1,69 +1,248 @@
 {
-  "candidate_count": 526,
+  "candidate_count": 531,
   "completed_queries": [
     "news:https://securitylab.amnesty.org/feed/",
     "news:https://citizenlab.ca/feed/",
+    "dns:domain:cpu20fk3p.dashboardprompt.com",
+    "dns:domain:2025eaca.com",
+    "dns:domain:2d3.xyz",
+    "dns:domain:33jl.app",
+    "dns:domain:443809.cc",
+    "dns:domain:783330.email",
+    "dns:domain:89phpcom.com",
+    "dns:domain:1xy.eternalspark.xyz",
+    "dns:domain:4sk.eternalspark.xyz",
+    "dns:domain:4tb.eternalspark.xyz",
+    "dns:domain:6nu.eternalspark.xyz",
+    "dns:domain:8be.eternalspark.xyz",
+    "dns:domain:8el.eternalspark.xyz",
+    "dns:domain:888winsh.com",
+    "dns:domain:1win-1.cl",
+    "measure:domain:67017.club",
+    "dns:domain:67017.club",
+    "dns:domain:0.hiu33.workers.dev",
+    "measure:domain:0.hiu33.workers.dev",
+    "dns:domain:0088betb.com",
+    "measure:domain:0088betb.com",
+    "dns:domain:020tt.com",
+    "measure:domain:020tt.com",
+    "dns:domain:028tt.com",
+    "measure:domain:028tt.com",
+    "dns:domain:10-zy-ypsp.mjuygb67.workers.dev",
+    "measure:domain:10-zy-ypsp.mjuygb67.workers.dev",
+    "dns:domain:10-zy-yx.mjuygb67.workers.dev",
+    "measure:domain:10-zy-yx.mjuygb67.workers.dev",
+    "dns:domain:100yo.cn",
+    "measure:domain:100yo.cn",
+    "dns:domain:10655889.com",
+    "measure:domain:10655889.com",
+    "dns:domain:11-js-spyp.mjuygb67.workers.dev",
+    "measure:domain:11-js-spyp.mjuygb67.workers.dev",
+    "dns:domain:11-js-yx.mjuygb67.workers.dev",
+    "measure:domain:11-js-yx.mjuygb67.workers.dev",
+    "dns:domain:11tbet12r.top",
+    "measure:domain:11tbet12r.top",
+    "dns:domain:1200winfc.com",
+    "measure:domain:1200winfc.com",
+    "dns:domain:123-dzo.123dzocasinobet.com",
+    "measure:domain:123-dzo.123dzocasinobet.com",
+    "dns:domain:123.yansariel.cc.cd",
+    "measure:domain:123.yansariel.cc.cd",
+    "dns:domain:123dzocasinobet.com",
+    "measure:domain:123dzocasinobet.com",
+    "dns:domain:12uu88.app",
+    "measure:domain:12uu88.app",
+    "dns:domain:158bit.net",
+    "measure:domain:158bit.net",
+    "dns:domain:1777betfb.com",
+    "measure:domain:1777betfb.com",
+    "dns:domain:192168o1.cc",
+    "measure:domain:192168o1.cc",
+    "dns:domain:1ban.cc",
+    "measure:domain:1ban.cc",
+    "dns:domain:1lott.cloud",
+    "measure:domain:1lott.cloud",
+    "dns:domain:1naya.cn",
+    "measure:domain:1naya.cn",
+    "dns:domain:1router.com",
+    "measure:domain:1router.com",
+    "dns:domain:2-yd-yx.mjuygb67.workers.dev",
+    "measure:domain:2-yd-yx.mjuygb67.workers.dev",
+    "dns:domain:20230814.inkyiyo.workers.dev",
+    "measure:domain:20230814.inkyiyo.workers.dev",
+    "dns:domain:20bgd11.com",
+    "measure:domain:20bgd11.com",
+    "dns:domain:2144z.tv",
+    "measure:domain:2144z.tv",
+    "dns:domain:2233.inkyiyo.workers.dev",
+    "measure:domain:2233.inkyiyo.workers.dev",
+    "dns:domain:22999908.com",
+    "measure:domain:22999908.com",
+    "dns:domain:22bb.app",
+    "measure:domain:22bb.app",
+    "dns:domain:22ccbets.com",
+    "measure:domain:22ccbets.com",
+    "dns:domain:22job.pro",
+    "measure:domain:22job.pro",
+    "dns:domain:23.people-people.app",
+    "measure:domain:23.people-people.app",
+    "dns:domain:247stats.com",
+    "measure:domain:247stats.com",
+    "dns:domain:2647montereyblvd.com",
+    "measure:domain:2647montereyblvd.com",
+    "dns:domain:2663.casino",
+    "measure:domain:2663.casino",
+    "dns:domain:2treehousellc-com.sitessmith.com",
+    "measure:domain:2treehousellc-com.sitessmith.com",
+    "dns:domain:33033688.com",
+    "measure:domain:33033688.com",
+    "dns:domain:33rr.22bb.app",
+    "measure:domain:33rr.22bb.app",
+    "dns:domain:355betws.com",
+    "measure:domain:355betws.com",
+    "dns:domain:399bet33.com",
+    "measure:domain:399bet33.com",
+    "dns:domain:399slots.lat",
+    "measure:domain:399slots.lat",
+    "dns:domain:3fun.club",
+    "measure:domain:3fun.club",
+    "dns:domain:4000135800.com",
+    "measure:domain:4000135800.com",
+    "dns:domain:44rrapk.com",
+    "measure:domain:44rrapk.com",
+    "dns:domain:4bdt99.cam",
+    "measure:domain:4bdt99.cam",
+    "dns:domain:4m7x9b.com",
+    "measure:domain:4m7x9b.com",
+    "dns:domain:5-cn-yx.mjuygb67.workers.dev",
+    "measure:domain:5-cn-yx.mjuygb67.workers.dev",
+    "dns:domain:5-lr-yx.mjuygb67.workers.dev",
+    "measure:domain:5-lr-yx.mjuygb67.workers.dev",
+    "dns:domain:519897793.xyz",
+    "measure:domain:519897793.xyz",
+    "dns:domain:51qer.com",
+    "measure:domain:51qer.com",
+    "dns:domain:51shiping.net",
+    "measure:domain:51shiping.net",
+    "dns:domain:51xmmw.com",
+    "measure:domain:51xmmw.com",
+    "dns:domain:547546.com",
+    "measure:domain:547546.com",
+    "dns:domain:556bet-bonus.com",
+    "measure:domain:556bet-bonus.com",
+    "dns:domain:55clubs.link",
+    "measure:domain:55clubs.link",
+    "dns:domain:55rp66.com",
+    "measure:domain:55rp66.com",
+    "dns:domain:5c458.com",
+    "measure:domain:5c458.com",
+    "dns:domain:5pplegal.com",
+    "measure:domain:5pplegal.com",
+    "dns:domain:6-ss-ypsp.mjuygb67.workers.dev",
+    "measure:domain:6-ss-ypsp.mjuygb67.workers.dev",
+    "dns:domain:6-ss-yx.mjuygb67.workers.dev",
+    "measure:domain:6-ss-yx.mjuygb67.workers.dev",
+    "dns:domain:6019222.com",
+    "measure:domain:6019222.com",
+    "dns:domain:602340760.xyz",
+    "measure:domain:602340760.xyz",
+    "dns:domain:64phmajesty.xyz",
+    "measure:domain:64phmajesty.xyz",
+    "dns:domain:656737.com",
+    "measure:domain:656737.com",
+    "dns:domain:67h225.com",
+    "measure:domain:67h225.com",
+    "dns:domain:6947y.top",
+    "measure:domain:6947y.top",
+    "dns:domain:69k5057q0r.519897793.xyz",
+    "measure:domain:69k5057q0r.519897793.xyz",
+    "dns:domain:6guacm32mz.519897793.xyz",
+    "measure:domain:6guacm32mz.519897793.xyz",
+    "dns:domain:6nchain.cn",
+    "measure:domain:6nchain.cn",
+    "dns:domain:70dollar-30voucer.brotherseventcenter.com",
+    "measure:domain:70dollar-30voucer.brotherseventcenter.com",
+    "dns:domain:71902.com",
+    "measure:domain:71902.com",
+    "dns:domain:748392.vu",
+    "measure:domain:748392.vu",
+    "dns:domain:771287.com",
+    "measure:domain:771287.com",
+    "dns:domain:7777mr.com",
+    "measure:domain:7777mr.com",
+    "dns:domain:777hokigacor.xyz",
+    "measure:domain:777hokigacor.xyz",
+    "dns:domain:777ya.vu",
+    "measure:domain:777ya.vu",
+    "dns:domain:7799betvip.com",
+    "measure:domain:7799betvip.com",
+    "dns:domain:77win9loginvip.com",
+    "measure:domain:77win9loginvip.com",
+    "dns:domain:7a7777.net",
+    "measure:domain:7a7777.net",
+    "dns:domain:7k5f98qx6c.top",
+    "measure:domain:7k5f98qx6c.top",
+    "dns:domain:7q777.casino",
+    "measure:domain:7q777.casino",
+    "dns:domain:88ef3.cam",
+    "measure:domain:88ef3.cam",
+    "dns:domain:89y.com.br",
+    "measure:domain:89y.com.br",
+    "dns:domain:www.unlockcredit.net",
+    "measure:domain:www.unlockcredit.net",
     "dns:domain:1win-eeh.top",
     "measure:domain:1win-eeh.top",
-    "urlscan:domain:accountapp.xyz",
-    "dns:domain:accountapp.xyz",
-    "urlscan:domain:accountcanceled.com",
-    "dns:domain:accountcanceled.com",
-    "urlscan:domain:accountnotify.com",
-    "dns:domain:accountnotify.com",
-    "measure:domain:accountnotify.com",
-    "urlscan:domain:accounts-mysecure.com",
-    "dns:domain:accounts-mysecure.com",
-    "urlscan:domain:accounts-mysecures.com",
-    "dns:domain:accounts-mysecures.com",
-    "urlscan:domain:accounts-secuirty.com",
-    "dns:domain:accounts-secuirty.com",
-    "urlscan:domain:accounts-securtiy.com",
-    "dns:domain:accounts-securtiy.com",
-    "urlscan:domain:accounts-servicse.com",
-    "dns:domain:accounts-servicse.com",
-    "urlscan:domain:accounts-settings.com",
-    "dns:domain:accounts-settings.com",
-    "urlscan:domain:accounts.loginshare.info",
-    "dns:domain:accounts.loginshare.info",
-    "urlscan:domain:accounts.mx",
-    "dns:domain:accounts.mx",
-    "urlscan:domain:accountsections.com",
-    "dns:domain:accountsections.com",
-    "urlscan:domain:accountsecurities.org",
-    "dns:domain:accountsecurities.org",
-    "urlscan:domain:accountsgoog1e.com",
-    "dns:domain:accountsgoog1e.com",
-    "urlscan:domain:acetonenemesis.net",
-    "dns:domain:acetonenemesis.net",
-    "urlscan:domain:achinessfiddle.net",
-    "dns:domain:achinessfiddle.net",
-    "urlscan:domain:acidconfront.link",
-    "dns:domain:acidconfront.link",
-    "urlscan:domain:acquaditerraverde.com",
-    "dns:domain:acquaditerraverde.com",
-    "urlscan:domain:activate-discount.com",
-    "dns:domain:activate-discount.com",
-    "urlscan:domain:activatepromenade.org",
-    "dns:domain:activatepromenade.org",
-    "urlscan:domain:active-folders.com",
-    "dns:domain:active-folders.com",
-    "urlscan:domain:activecurrent.net",
-    "dns:domain:activecurrent.net",
-    "urlscan:domain:actorsshop.net",
-    "dns:domain:actorsshop.net",
-    "urlscan:domain:actu24.online",
-    "dns:domain:actu24.online"
+    "urlscan:domain:actumali.org",
+    "dns:domain:actumali.org",
+    "urlscan:domain:acutelysilenced.net",
+    "dns:domain:acutelysilenced.net",
+    "urlscan:domain:acutenessoverwrite.net",
+    "dns:domain:acutenessoverwrite.net",
+    "urlscan:domain:ad-generator.net",
+    "dns:domain:ad-generator.net",
+    "urlscan:domain:ad-switcher.com",
+    "dns:domain:ad-switcher.com",
+    "urlscan:domain:add-client.com",
+    "dns:domain:add-client.com",
+    "urlscan:domain:additional-costs.com",
+    "dns:domain:additional-costs.com",
+    "urlscan:domain:addmyid.net",
+    "dns:domain:addmyid.net",
+    "urlscan:domain:addons.news",
+    "dns:domain:addons.news",
+    "urlscan:domain:addresstimeframe.com",
+    "dns:domain:addresstimeframe.com",
+    "urlscan:domain:adeal4u.co",
+    "dns:domain:adeal4u.co",
+    "urlscan:domain:adibjan.net",
+    "dns:domain:adibjan.net",
+    "urlscan:domain:adjust-local-settings.com",
+    "dns:domain:adjust-local-settings.com",
+    "urlscan:domain:adjustlocalsettings.net",
+    "dns:domain:adjustlocalsettings.net",
+    "urlscan:domain:adminmail.online",
+    "dns:domain:adminmail.online",
+    "urlscan:domain:adscreator.net",
+    "dns:domain:adscreator.net",
+    "measure:domain:adscreator.net",
+    "urlscan:domain:adservices.gr.com",
+    "dns:domain:adservices.gr.com",
+    "urlscan:domain:adsload.co",
+    "dns:domain:adsload.co",
+    "urlscan:domain:adsmetrics.co",
+    "dns:domain:adsmetrics.co",
+    "urlscan:domain:adultpcz.xyz",
+    "dns:domain:adultpcz.xyz",
+    "urlscan:domain:advert-time.com",
+    "dns:domain:advert-time.com",
+    "urlscan:domain:advert-track.com",
+    "dns:domain:advert-track.com",
+    "urlscan:domain:advertsservices.com",
+    "dns:domain:advertsservices.com",
+    "urlscan:domain:advfb.xyz",
+    "dns:domain:advfb.xyz"
   ],
   "errors": [
-    {
-      "error": "ValueError",
-      "query": "measure:domain:1win-1.cl"
-    },
-    {
-      "error": "ValueError",
-      "query": "measure:domain:67017.club"
-    },
     {
       "error": "ValueError",
       "query": "measure:domain:cpu20fk3p.dashboardprompt.com"
@@ -119,6 +298,198 @@
     {
       "error": "ValueError",
       "query": "measure:domain:888winsh.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:1win-1.cl"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:actumali.org"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:actumali.org"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:acutelysilenced.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:acutelysilenced.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:acutenessoverwrite.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:acutenessoverwrite.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:ad-generator.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:ad-generator.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:ad-switcher.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:ad-switcher.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:add-client.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:add-client.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:additional-costs.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:additional-costs.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:addmyid.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:addmyid.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:addons.news"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:addons.news"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:addresstimeframe.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:addresstimeframe.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:adeal4u.co"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:adeal4u.co"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:adibjan.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:adibjan.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:adjust-local-settings.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:adjust-local-settings.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:adjustlocalsettings.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:adjustlocalsettings.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:adminmail.online"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:adminmail.online"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:adscreator.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:adservices.gr.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:adservices.gr.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:adsload.co"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:adsload.co"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:adsmetrics.co"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:adsmetrics.co"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:adultpcz.xyz"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:adultpcz.xyz"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:advert-time.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:advert-time.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:advert-track.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:advert-track.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:advertsservices.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:advertsservices.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:advfb.xyz"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:advfb.xyz"
     },
     {
       "error": "OSError",
@@ -4791,10 +5162,10 @@
     "max_seed_domains": 24,
     "probe_path": "/"
   },
-  "observed_at": "2026-11-28T15:50:59.053016+00:00",
-  "pending_tasks": 1182,
+  "observed_at": "2026-11-29T15:53:14.804969+00:00",
+  "pending_tasks": 1228,
   "providers": {
-    "at": "2026-11-28T14:39:02.098308+00:00",
+    "at": "2026-11-29T14:40:58.539878+00:00",
     "blocked": {},
     "calls": {
       "censys": 2,
@@ -5123,7 +5494,7 @@
         "status": 404
       }
     ],
-    "generated_at": "2026-11-28T14:33:05.701815+00:00",
+    "generated_at": "2026-11-29T14:34:56.425253+00:00",
     "remaining_daily_allowance": {
       "retrieve": 10000,
       "search": 950
