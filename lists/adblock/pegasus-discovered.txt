@@ -6,8 +6,8 @@
 ! Sources: Frozen bootstrap and independent evidence register; see docs/SOURCES.md
 ! Issues: https://github.com/LeonardSEO/pegasus-blocklist/issues
 ! Expires: 1 day
-! Last modified: 29 Nov 2026 16:02 UTC
-! Version: 2026.1129.160215
+! Last modified: 30 Nov 2026 19:54 UTC
+! Version: 2026.1130.195435
 ! Syntax: Adblock domain rules (AdGuard Home, uBlock Origin)
 ! Number of entries: 0
 ! Number of domains: 0

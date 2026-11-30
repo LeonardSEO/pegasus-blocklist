@@ -1,5 +1,5 @@
 {
-  "candidate_count": 531,
+  "candidate_count": 542,
   "completed_queries": [
     "news:https://securitylab.amnesty.org/feed/",
     "news:https://citizenlab.ca/feed/",
@@ -18,8 +18,6 @@
     "dns:domain:8el.eternalspark.xyz",
     "dns:domain:888winsh.com",
     "dns:domain:1win-1.cl",
-    "measure:domain:67017.club",
-    "dns:domain:67017.club",
     "dns:domain:0.hiu33.workers.dev",
     "measure:domain:0.hiu33.workers.dev",
     "dns:domain:0088betb.com",
@@ -66,6 +64,8 @@
     "measure:domain:1naya.cn",
     "dns:domain:1router.com",
     "measure:domain:1router.com",
+    "dns:domain:1win-eeh.top",
+    "measure:domain:1win-eeh.top",
     "dns:domain:2-yd-yx.mjuygb67.workers.dev",
     "measure:domain:2-yd-yx.mjuygb67.workers.dev",
     "dns:domain:20230814.inkyiyo.workers.dev",
@@ -150,6 +150,8 @@
     "measure:domain:64phmajesty.xyz",
     "dns:domain:656737.com",
     "measure:domain:656737.com",
+    "dns:domain:67017.club",
+    "measure:domain:67017.club",
     "dns:domain:67h225.com",
     "measure:domain:67h225.com",
     "dns:domain:6947y.top",
@@ -163,7 +165,6 @@
     "dns:domain:70dollar-30voucer.brotherseventcenter.com",
     "measure:domain:70dollar-30voucer.brotherseventcenter.com",
     "dns:domain:71902.com",
-    "measure:domain:71902.com",
     "dns:domain:748392.vu",
     "measure:domain:748392.vu",
     "dns:domain:771287.com",
@@ -190,57 +191,55 @@
     "measure:domain:89y.com.br",
     "dns:domain:www.unlockcredit.net",
     "measure:domain:www.unlockcredit.net",
-    "dns:domain:1win-eeh.top",
-    "measure:domain:1win-eeh.top",
-    "urlscan:domain:actumali.org",
-    "dns:domain:actumali.org",
-    "urlscan:domain:acutelysilenced.net",
-    "dns:domain:acutelysilenced.net",
-    "urlscan:domain:acutenessoverwrite.net",
-    "dns:domain:acutenessoverwrite.net",
-    "urlscan:domain:ad-generator.net",
-    "dns:domain:ad-generator.net",
-    "urlscan:domain:ad-switcher.com",
-    "dns:domain:ad-switcher.com",
-    "urlscan:domain:add-client.com",
-    "dns:domain:add-client.com",
-    "urlscan:domain:additional-costs.com",
-    "dns:domain:additional-costs.com",
-    "urlscan:domain:addmyid.net",
-    "dns:domain:addmyid.net",
-    "urlscan:domain:addons.news",
-    "dns:domain:addons.news",
-    "urlscan:domain:addresstimeframe.com",
-    "dns:domain:addresstimeframe.com",
-    "urlscan:domain:adeal4u.co",
-    "dns:domain:adeal4u.co",
-    "urlscan:domain:adibjan.net",
-    "dns:domain:adibjan.net",
-    "urlscan:domain:adjust-local-settings.com",
-    "dns:domain:adjust-local-settings.com",
-    "urlscan:domain:adjustlocalsettings.net",
-    "dns:domain:adjustlocalsettings.net",
-    "urlscan:domain:adminmail.online",
-    "dns:domain:adminmail.online",
-    "urlscan:domain:adscreator.net",
-    "dns:domain:adscreator.net",
-    "measure:domain:adscreator.net",
-    "urlscan:domain:adservices.gr.com",
-    "dns:domain:adservices.gr.com",
-    "urlscan:domain:adsload.co",
-    "dns:domain:adsload.co",
-    "urlscan:domain:adsmetrics.co",
-    "dns:domain:adsmetrics.co",
-    "urlscan:domain:adultpcz.xyz",
-    "dns:domain:adultpcz.xyz",
-    "urlscan:domain:advert-time.com",
-    "dns:domain:advert-time.com",
-    "urlscan:domain:advert-track.com",
-    "dns:domain:advert-track.com",
-    "urlscan:domain:advertsservices.com",
-    "dns:domain:advertsservices.com",
-    "urlscan:domain:advfb.xyz",
-    "dns:domain:advfb.xyz"
+    "urlscan:domain:aerosolchoosing.link",
+    "dns:domain:aerosolchoosing.link",
+    "urlscan:domain:aerospacecesarean.net",
+    "dns:domain:aerospacecesarean.net",
+    "urlscan:domain:affairplausibly.com",
+    "dns:domain:affairplausibly.com",
+    "urlscan:domain:affise.app",
+    "dns:domain:affise.app",
+    "urlscan:domain:affordculminate.com",
+    "dns:domain:affordculminate.com",
+    "urlscan:domain:aflameattentive.org",
+    "dns:domain:aflameattentive.org",
+    "urlscan:domain:afraidprevalent.net",
+    "dns:domain:afraidprevalent.net",
+    "urlscan:domain:africatech.eu",
+    "dns:domain:africatech.eu",
+    "measure:domain:africatech.eu",
+    "urlscan:domain:afrinews.eu",
+    "dns:domain:afrinews.eu",
+    "urlscan:domain:afriquenouvelle.com",
+    "dns:domain:afriquenouvelle.com",
+    "urlscan:domain:aftermathafoot.net",
+    "dns:domain:aftermathafoot.net",
+    "urlscan:domain:aghastmascot.net",
+    "dns:domain:aghastmascot.net",
+    "urlscan:domain:agilityprocessing.net",
+    "dns:domain:agilityprocessing.net",
+    "measure:domain:agilityprocessing.net",
+    "dns:domain:agreeablyboxcar.net",
+    "urlscan:domain:agreedflatfoot.com",
+    "dns:domain:agreedflatfoot.com",
+    "urlscan:domain:agreementdental.net",
+    "dns:domain:agreementdental.net",
+    "urlscan:domain:ahoyculinary.org",
+    "dns:domain:ahoyculinary.org",
+    "urlscan:domain:aideoutskirts.com",
+    "dns:domain:aideoutskirts.com",
+    "urlscan:domain:aircraftsxhibition.com",
+    "dns:domain:aircraftsxhibition.com",
+    "urlscan:domain:airsoluzioni.com",
+    "dns:domain:airsoluzioni.com",
+    "urlscan:domain:ajelnews.net",
+    "dns:domain:ajelnews.net",
+    "urlscan:domain:akhbar-aliqtisad.com",
+    "dns:domain:akhbar-aliqtisad.com",
+    "urlscan:domain:akhbar-almasdar.com",
+    "dns:domain:akhbar-almasdar.com",
+    "urlscan:domain:akhbar-arabia.com",
+    "dns:domain:akhbar-arabia.com"
   ],
   "errors": [
     {
@@ -302,6 +301,198 @@
     {
       "error": "ValueError",
       "query": "measure:domain:1win-1.cl"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:71902.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:aerosolchoosing.link"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:aerosolchoosing.link"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:aerospacecesarean.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:aerospacecesarean.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:affairplausibly.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:affairplausibly.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:affise.app"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:affise.app"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:affordculminate.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:affordculminate.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:aflameattentive.org"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:aflameattentive.org"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:afraidprevalent.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:afraidprevalent.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:africatech.eu"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:afrinews.eu"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:afrinews.eu"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:afriquenouvelle.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:afriquenouvelle.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:aftermathafoot.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:aftermathafoot.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:aghastmascot.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:aghastmascot.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:agilityprocessing.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:agreeablyboxcar.net"
+    },
+    {
+      "error": "OSError",
+      "query": "urlscan:domain:agreeablyboxcar.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:agreeablyboxcar.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:agreedflatfoot.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:agreedflatfoot.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:agreementdental.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:agreementdental.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:ahoyculinary.org"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:ahoyculinary.org"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:aideoutskirts.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:aideoutskirts.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:aircraftsxhibition.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:aircraftsxhibition.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:airsoluzioni.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:airsoluzioni.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:ajelnews.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:ajelnews.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:akhbar-aliqtisad.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:akhbar-aliqtisad.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:akhbar-almasdar.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:akhbar-almasdar.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:akhbar-arabia.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:akhbar-arabia.com"
     },
     {
       "error": "OSError",
@@ -5162,10 +5353,10 @@
     "max_seed_domains": 24,
     "probe_path": "/"
   },
-  "observed_at": "2026-11-29T15:53:14.804969+00:00",
-  "pending_tasks": 1228,
+  "observed_at": "2026-11-30T19:45:10.121100+00:00",
+  "pending_tasks": 1276,
   "providers": {
-    "at": "2026-11-29T14:40:58.539878+00:00",
+    "at": "2026-11-30T17:33:41.319105+00:00",
     "blocked": {},
     "calls": {
       "censys": 2,
@@ -5423,9 +5614,9 @@
       },
       {
         "action": "search",
-        "error": null,
+        "error": "TimeoutError",
         "provider": "urlscan",
-        "status": 200
+        "status": 0
       },
       {
         "action": "search",
@@ -5494,7 +5685,7 @@
         "status": 404
       }
     ],
-    "generated_at": "2026-11-29T14:34:56.425253+00:00",
+    "generated_at": "2026-11-30T17:27:32.904101+00:00",
     "remaining_daily_allowance": {
       "retrieve": 10000,
       "search": 950
