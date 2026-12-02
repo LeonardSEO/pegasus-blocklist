@@ -1,5 +1,5 @@
 {
-  "candidate_count": 542,
+  "candidate_count": 544,
   "completed_queries": [
     "news:https://securitylab.amnesty.org/feed/",
     "news:https://citizenlab.ca/feed/",
@@ -18,6 +18,8 @@
     "dns:domain:8el.eternalspark.xyz",
     "dns:domain:888winsh.com",
     "dns:domain:1win-1.cl",
+    "measure:domain:71902.com",
+    "dns:domain:71902.com",
     "dns:domain:0.hiu33.workers.dev",
     "measure:domain:0.hiu33.workers.dev",
     "dns:domain:0088betb.com",
@@ -161,10 +163,8 @@
     "dns:domain:6guacm32mz.519897793.xyz",
     "measure:domain:6guacm32mz.519897793.xyz",
     "dns:domain:6nchain.cn",
-    "measure:domain:6nchain.cn",
     "dns:domain:70dollar-30voucer.brotherseventcenter.com",
     "measure:domain:70dollar-30voucer.brotherseventcenter.com",
-    "dns:domain:71902.com",
     "dns:domain:748392.vu",
     "measure:domain:748392.vu",
     "dns:domain:771287.com",
@@ -191,55 +191,55 @@
     "measure:domain:89y.com.br",
     "dns:domain:www.unlockcredit.net",
     "measure:domain:www.unlockcredit.net",
-    "urlscan:domain:aerosolchoosing.link",
-    "dns:domain:aerosolchoosing.link",
-    "urlscan:domain:aerospacecesarean.net",
-    "dns:domain:aerospacecesarean.net",
-    "urlscan:domain:affairplausibly.com",
-    "dns:domain:affairplausibly.com",
-    "urlscan:domain:affise.app",
-    "dns:domain:affise.app",
-    "urlscan:domain:affordculminate.com",
-    "dns:domain:affordculminate.com",
-    "urlscan:domain:aflameattentive.org",
-    "dns:domain:aflameattentive.org",
-    "urlscan:domain:afraidprevalent.net",
-    "dns:domain:afraidprevalent.net",
-    "urlscan:domain:africatech.eu",
-    "dns:domain:africatech.eu",
-    "measure:domain:africatech.eu",
-    "urlscan:domain:afrinews.eu",
-    "dns:domain:afrinews.eu",
-    "urlscan:domain:afriquenouvelle.com",
-    "dns:domain:afriquenouvelle.com",
-    "urlscan:domain:aftermathafoot.net",
-    "dns:domain:aftermathafoot.net",
-    "urlscan:domain:aghastmascot.net",
-    "dns:domain:aghastmascot.net",
-    "urlscan:domain:agilityprocessing.net",
-    "dns:domain:agilityprocessing.net",
-    "measure:domain:agilityprocessing.net",
-    "dns:domain:agreeablyboxcar.net",
-    "urlscan:domain:agreedflatfoot.com",
-    "dns:domain:agreedflatfoot.com",
-    "urlscan:domain:agreementdental.net",
-    "dns:domain:agreementdental.net",
-    "urlscan:domain:ahoyculinary.org",
-    "dns:domain:ahoyculinary.org",
-    "urlscan:domain:aideoutskirts.com",
-    "dns:domain:aideoutskirts.com",
-    "urlscan:domain:aircraftsxhibition.com",
-    "dns:domain:aircraftsxhibition.com",
-    "urlscan:domain:airsoluzioni.com",
-    "dns:domain:airsoluzioni.com",
-    "urlscan:domain:ajelnews.net",
-    "dns:domain:ajelnews.net",
-    "urlscan:domain:akhbar-aliqtisad.com",
-    "dns:domain:akhbar-aliqtisad.com",
-    "urlscan:domain:akhbar-almasdar.com",
-    "dns:domain:akhbar-almasdar.com",
-    "urlscan:domain:akhbar-arabia.com",
-    "dns:domain:akhbar-arabia.com"
+    "urlscan:domain:allfadiha.co",
+    "dns:domain:allfadiha.co",
+    "urlscan:domain:alljazeera.co",
+    "dns:domain:alljazeera.co",
+    "dns:domain:allladiesloveme.com",
+    "urlscan:domain:alloggiocenthia.com",
+    "dns:domain:alloggiocenthia.com",
+    "urlscan:domain:allthecolorsyoulike.com",
+    "dns:domain:allthecolorsyoulike.com",
+    "urlscan:domain:allthegamesyouneed.com",
+    "dns:domain:allthegamesyouneed.com",
+    "urlscan:domain:allthemakeupyouneed.com",
+    "dns:domain:allthemakeupyouneed.com",
+    "urlscan:domain:allthesongsyoulike.com",
+    "dns:domain:allthesongsyoulike.com",
+    "urlscan:domain:alluneed4home.net",
+    "dns:domain:alluneed4home.net",
+    "urlscan:domain:almasryelyuom.com",
+    "dns:domain:almasryelyuom.com",
+    "urlscan:domain:almentaricollections.net",
+    "dns:domain:almentaricollections.net",
+    "urlscan:domain:alphabetrepeal.org",
+    "dns:domain:alphabetrepeal.org",
+    "urlscan:domain:alpharythme.com",
+    "dns:domain:alpharythme.com",
+    "urlscan:domain:alpineai.uk",
+    "dns:domain:alpineai.uk",
+    "urlscan:domain:alraeeenews.com",
+    "dns:domain:alraeeenews.com",
+    "urlscan:domain:alraeesnews.net",
+    "dns:domain:alraeesnews.net",
+    "urlscan:domain:alrainew.com",
+    "dns:domain:alrainew.com",
+    "measure:domain:alrainew.com",
+    "urlscan:domain:althoughslot.net",
+    "dns:domain:althoughslot.net",
+    "urlscan:domain:altsantiri.news",
+    "dns:domain:altsantiri.news",
+    "urlscan:domain:aluminummollusk.com",
+    "dns:domain:aluminummollusk.com",
+    "urlscan:domain:alumnipolar.com",
+    "dns:domain:alumnipolar.com",
+    "urlscan:domain:alyshacoffee.com",
+    "dns:domain:alyshacoffee.com",
+    "urlscan:domain:amazing.lab",
+    "dns:domain:amazing.lab",
+    "urlscan:domain:amazingpotluck.net",
+    "dns:domain:amazingpotluck.net",
+    "measure:domain:viewstracker.com"
   ],
   "errors": [
     {
@@ -304,7 +304,199 @@
     },
     {
       "error": "ValueError",
-      "query": "measure:domain:71902.com"
+      "query": "measure:domain:6nchain.cn"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:allfadiha.co"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:allfadiha.co"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:alljazeera.co"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:alljazeera.co"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:allladiesloveme.com"
+    },
+    {
+      "error": "OSError",
+      "query": "urlscan:domain:allladiesloveme.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:allladiesloveme.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:alloggiocenthia.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:alloggiocenthia.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:allthecolorsyoulike.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:allthecolorsyoulike.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:allthegamesyouneed.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:allthegamesyouneed.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:allthemakeupyouneed.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:allthemakeupyouneed.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:allthesongsyoulike.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:allthesongsyoulike.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:alluneed4home.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:alluneed4home.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:almasryelyuom.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:almasryelyuom.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:almentaricollections.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:almentaricollections.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:alphabetrepeal.org"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:alphabetrepeal.org"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:alpharythme.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:alpharythme.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:alpineai.uk"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:alpineai.uk"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:alraeeenews.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:alraeeenews.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:alraeesnews.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:alraeesnews.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:alrainew.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:althoughslot.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:althoughslot.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:altsantiri.news"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:altsantiri.news"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:aluminummollusk.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:aluminummollusk.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:alumnipolar.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:alumnipolar.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:alyshacoffee.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:alyshacoffee.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:amazing.lab"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:amazing.lab"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:amazingpotluck.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:amazingpotluck.net"
     },
     {
       "error": "OSError",
@@ -3103,10 +3295,6 @@
       "query": "ct:domain:viewstracker.com"
     },
     {
-      "error": "ValueError",
-      "query": "measure:domain:viewstracker.com"
-    },
-    {
       "error": "OSError",
       "query": "ct:domain:vindicatestew.net"
     },
@@ -5353,10 +5541,10 @@
     "max_seed_domains": 24,
     "probe_path": "/"
   },
-  "observed_at": "2026-11-30T19:45:10.121100+00:00",
-  "pending_tasks": 1276,
+  "observed_at": "2026-12-02T03:39:11.125543+00:00",
+  "pending_tasks": 1323,
   "providers": {
-    "at": "2026-11-30T17:33:41.319105+00:00",
+    "at": "2026-12-02T00:31:40.593873+00:00",
     "blocked": {},
     "calls": {
       "censys": 2,
@@ -5548,75 +5736,75 @@
       },
       {
         "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
-        "error": null,
-        "provider": "urlscan",
-        "status": 200
-      },
-      {
-        "action": "search",
         "error": "TimeoutError",
         "provider": "urlscan",
         "status": 0
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
+      },
+      {
+        "action": "search",
+        "error": null,
+        "provider": "urlscan",
+        "status": 200
       },
       {
         "action": "search",
@@ -5685,7 +5873,7 @@
         "status": 404
       }
     ],
-    "generated_at": "2026-11-30T17:27:32.904101+00:00",
+    "generated_at": "2026-12-02T00:25:29.984198+00:00",
     "remaining_daily_allowance": {
       "retrieve": 10000,
       "search": 950
