@@ -4378,15 +4378,16 @@
         "895ec36deb07881655294c892fcd635cdccec4c017c44c47cea22f1bcdc2243b",
         "b19b06d978f5a7d9693f78872d316183ff9d4a929f58ad378d9cf2ddea566f97",
         "e894270a4ef523e16a0fd482920c8eb7ef307cab1fb3cafca8ba2b019127f2e2",
-        "e95ce5d72121c22e51063ee609392d4a8f9bad6ef571d87acea6be6cda0da627"
+        "e95ce5d72121c22e51063ee609392d4a8f9bad6ef571d87acea6be6cda0da627",
+        "d7bafc0bea0743fffad622c3ac34a6b63622bf65578cd6825e4b1fb0f5d07bc9"
       ],
       "families": [],
       "first_seen": "2026-11-10T00:53:07+00:00",
       "last_attempts": {
         "dns": "2026-12-03T08:19:42.318935+00:00",
-        "measure": "2026-12-03T08:19:42.318935+00:00"
+        "measure": "2026-12-03T12:43:01.335752+00:00"
       },
-      "last_seen": "2026-12-03T08:19:50.326334+00:00",
+      "last_seen": "2026-12-03T12:43:02.067048+00:00",
       "origin": "censys-lookup",
       "sources": [],
       "status": "candidate",
@@ -6238,15 +6239,20 @@
         "83ad9c59f7e5bb078dc6826e61a6fb7185c2415af5f630dc93329f886c85a39b",
         "b748a89fad2f4f9d079db451883ca5faaff1a04b03f12a4042c6ec5538fc31b1",
         "d321cc89e8ab5489ee566cd8f74f5184551f491c06a9f32e8913d3e91eaac54f",
-        "fb497164a8a5f848281ad8d83d157ed398c98d07698dc94e1f453b01ea693122"
+        "fb497164a8a5f848281ad8d83d157ed398c98d07698dc94e1f453b01ea693122",
+        "43ab8c299fc65f2dc3ab7e4ded29828d4346584b24210cb13c75ad89c85c87cc",
+        "50963dee2e88931b84991936ddbb5e9cf673c768ebfcb287ae4328a755f0a03f",
+        "8305d86ec2c62c9f8e74b3310a93dd2b43d8a7fa850f8b3fef601fd9420997a9",
+        "a290ed0b02633a48057bd6a7ca947d8d5631186df599be72225bc0cba1582396",
+        "f5d4b8eeabdb44bc2be25015ce1d91a4ae54d0ed727a35e9b7442a5d5c6665f3"
       ],
       "families": [],
       "first_seen": "2026-11-09T23:24:13+00:00",
       "last_attempts": {
         "dns": "2026-12-03T08:19:42.318935+00:00",
-        "measure": "2026-12-03T08:19:42.318935+00:00"
+        "measure": "2026-12-03T12:43:01.335752+00:00"
       },
-      "last_seen": "2026-12-03T08:20:01.973815+00:00",
+      "last_seen": "2026-12-03T12:43:07.595307+00:00",
       "origin": "censys-lookup",
       "sources": [],
       "status": "candidate",
@@ -6759,15 +6765,18 @@
         "5b880a2cbc2bc13c76fd5b690463f01b429af2e57842384016bb2ff292559b83",
         "6916526ac50e45e34bcfbc9ef81608f76bd725e4d99338daa17e39a48e93a8ed",
         "8558a15a4d4c7ac9d328097ac0b2262c046c8ee8fe2c2d62d937213629414d11",
-        "e729730a2e6d4345e9c731511aa297920ff9800f538d9144b418b89957c9711a"
+        "e729730a2e6d4345e9c731511aa297920ff9800f538d9144b418b89957c9711a",
+        "22f5ec1c563d68dad0878bf523ab485a0628cb968b357b4fb1af35bb9e14872b",
+        "39c40eb510502306cb596b56b42029924a50475a3c93a148a4de328f0063b3ad",
+        "c4a1d0dfca3f4a0dd5f5917ef03c88b56902dd98db7026471a9a3a3bd92c4e04"
       ],
       "families": [],
       "first_seen": "2026-11-10T03:14:43+00:00",
       "last_attempts": {
         "dns": "2026-12-03T08:19:42.318935+00:00",
-        "measure": "2026-12-03T08:19:42.318935+00:00"
+        "measure": "2026-12-03T12:43:01.335752+00:00"
       },
-      "last_seen": "2026-12-03T08:20:03.872337+00:00",
+      "last_seen": "2026-12-03T12:43:11.525758+00:00",
       "origin": "censys-lookup",
       "sources": [],
       "status": "candidate",
@@ -7828,15 +7837,18 @@
         "7f5f03667be85cc86e03431965ae2663233839e8303b1328432d36b65c781eab",
         "99e13c1ae108fc2f68fc22fe1ce87efd46b768eefae04f1eb8bc8c5681405664",
         "ab432cf4d139440c17a7356ef0ac25825b761b41ae7dc40267f9733666155237",
-        "dfa0f42c6738fb534103f176828e065d0c05b90d7ad918447f58faa298e427c2"
+        "dfa0f42c6738fb534103f176828e065d0c05b90d7ad918447f58faa298e427c2",
+        "201ebd96c22da3d43bed753f1ea751b525c0a72690e0b3a79b1b4e2868c21e17",
+        "968895f49d2c423b766b65049aa9450a999458a55cbb450beb43bd2c4ce9baa6",
+        "dc7222f1052642248071e8f7041325c9c5e6986b40596b614b8c5785621fb474"
       ],
       "families": [],
       "first_seen": "2026-11-09T23:35:20+00:00",
       "last_attempts": {
         "dns": "2026-12-03T08:19:42.318935+00:00",
-        "measure": "2026-12-03T08:19:42.318935+00:00"
+        "measure": "2026-12-03T12:43:01.335752+00:00"
       },
-      "last_seen": "2026-12-03T08:20:04.866664+00:00",
+      "last_seen": "2026-12-03T12:43:12.359582+00:00",
       "origin": "censys-lookup",
       "sources": [],
       "status": "candidate",
@@ -14461,15 +14473,17 @@
         "258a7914067a9bbef0ceb5a91f3e5c1d4e97353041945ac22e67732dbacd2f81",
         "63cc9a09f4ee581614cf8f3f81a5350f902c07a53d7fc9d98924b280b1f7aaff",
         "aa6f2e82aa23fad5bad511d06a03377cd0df1b7e883d9025297a8fd9d05c106e",
-        "d9836ce49cd919e3936832fd444b627b0568e2b47878db31d0d339a17da690fd"
+        "d9836ce49cd919e3936832fd444b627b0568e2b47878db31d0d339a17da690fd",
+        "2cc8bc0241f0bea4e2767c718a0222786d98e10f7349bb67e137e1653d089fd9",
+        "e0f1a295525d1c89b9559de506ebeed5fe1bb37af86586c2bf675359c50d7bb0"
       ],
       "families": [],
       "first_seen": "2026-11-10T00:44:04+00:00",
       "last_attempts": {
         "dns": "2026-12-03T08:19:42.318935+00:00",
-        "measure": "2026-12-03T08:19:42.318935+00:00"
+        "measure": "2026-12-03T12:43:01.335752+00:00"
       },
-      "last_seen": "2026-12-03T08:20:11.488306+00:00",
+      "last_seen": "2026-12-03T12:43:12.657940+00:00",
       "origin": "censys-lookup",
       "sources": [],
       "status": "candidate",
@@ -30660,7 +30674,7 @@
       "first_seen": "2026-11-03T12:14:27.578106+00:00",
       "last_attempts": {
         "dns": "2026-12-03T08:19:42.318935+00:00",
-        "measure": "2026-12-03T08:19:42.318935+00:00"
+        "measure": "2026-12-03T12:43:01.335752+00:00"
       },
       "last_seen": "2026-12-03T08:19:43.236766+00:00",
       "origin": "certificate-san",
@@ -100933,11 +100947,12 @@
         "058dd0337dd56231b5f94ef313742a77bce910e25449a7bbbc9a5168e077b6e9",
         "270639389c90c0401fded690c81caeed90e703e471cc4ca722dbfb7d3884ee0b",
         "1a9dcc210e3c7aa8afb10c6ea43390855e3996e869c5d5b7d9f7232194fd999f",
-        "87efe447bcf19c0eadc5207838e4ef3cf299a12689c24cc1f94e8e7ce8e44e12"
+        "87efe447bcf19c0eadc5207838e4ef3cf299a12689c24cc1f94e8e7ce8e44e12",
+        "14b43f0efa462e656e3a36ec88e0128d6053e694e99dda5b2d737183e0a723fd"
       ],
       "families": [],
       "first_seen": "2026-11-12T15:37:58.482975+00:00",
-      "last_seen": "2026-12-03T08:19:43.925568+00:00",
+      "last_seen": "2026-12-03T12:43:02.067048+00:00",
       "origin": "redirect",
       "sources": [],
       "status": "candidate",
@@ -101065,11 +101080,17 @@
         "45fecaf921aaa729422e398c8d840f59823f4dbb1c91e6a06533e9534d54858c",
         "a5414f90d7cd677b554610d397179b86b2ac64b0345535d65420fa64afa5d405",
         "4763d4697e7532ab144410dfb9033d58f00513802e0afaf886c90a6ba3a1a0ac",
-        "c9e15b0187af9b3842af3c90213955e7adf3628f4ad13699b3f61306a7b53682"
+        "c9e15b0187af9b3842af3c90213955e7adf3628f4ad13699b3f61306a7b53682",
+        "4dedc4668e3d936dfc2574a3847e6a8da59833de5b570058519d9148053f87fd",
+        "5ed6d5971001b76f21acf51c533d1d2f15b12649bfb49c0d25bad1a8d7cdce64",
+        "90a3a752113e3500c9349717a4eef795676faf5e4c2342fee1fbc1e6603e9da1",
+        "bb5ab5456c982e61771cf5b3cf2b1b22ecb564cf574fdee96649e14dd5f10f12",
+        "dd6c24d1bc1f516ac24abf1502956d1d46f433b7d2b7c0f0e4b5dd0b7dfff3e6",
+        "f0fea80b2088400daf599d3638886c42cb418a73ceb1ab8a5218c173fd2579b2"
       ],
       "families": [],
       "first_seen": "2026-11-10T15:16:52.918900+00:00",
-      "last_seen": "2026-12-03T08:19:51.017925+00:00",
+      "last_seen": "2026-12-03T12:43:07.595307+00:00",
       "origin": "redirect",
       "sources": [],
       "status": "candidate",
@@ -139693,6 +139714,27 @@
       "recorded_at": "2026-11-12T15:40:16.638588+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=55rp66.com&type=CNAME"
     },
+    "14b43f0efa462e656e3a36ec88e0128d6053e694e99dda5b2d737183e0a723fd": {
+      "data": {
+        "body_bytes": 3330,
+        "body_sha256": "210cbc8d4fa5b0ed457d607e6efda0f9d00d171b2329dd53e27943f0cce950d9",
+        "content_type": "text/html",
+        "fingerprint": "9be5051c9f7bde7cd5957799fc62893105ab58b3489d5d9e16721c2d2fd75dd6",
+        "generic": false,
+        "host": "www.2025eaca.com",
+        "ip": "104.21.46.63",
+        "port": 80,
+        "server": "cloudflare",
+        "session": "45586059b4669b031fa85cb1ee96efce2eda9ae2fada9c31342c86b26c75b6d3",
+        "status": 200,
+        "truncated": false
+      },
+      "indicator": "domain:www.2025eaca.com",
+      "kind": "http",
+      "observed_at": "2026-12-03T12:43:02.067048+00:00",
+      "recorded_at": "2026-12-03T12:43:02.067048+00:00",
+      "source": "direct-root-probe"
+    },
     "14b50b357bea33a33d457ec6872e89ca583628b665bc5485696abd6754f41131": {
       "data": {
         "answers": [],
@@ -156119,6 +156161,24 @@
       "recorded_at": "2026-11-30T19:47:06.373931+00:00",
       "source": "direct-root-probe"
     },
+    "201ebd96c22da3d43bed753f1ea751b525c0a72690e0b3a79b1b4e2868c21e17": {
+      "data": {
+        "authenticated": false,
+        "certificate_der_base64": "MIIDjDCCAxGgAwIBAgISBdtJ7NeRupVV6ATVoUXGEGSaMAoGCCqGSM49BAMDMDMxCzAJBgNVBAYTAlVTMRYwFAYDVQQKEw1MZXQncyBFbmNyeXB0MQwwCgYDVQQDEwNZRTIwHhcNMjYxMTI5MTEwNjMyWhcNMjcwMjI3MTEwNjMxWjAUMRIwEAYDVQQDEwk0NDM4MDkuY2MwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAARC6HNZlwGACIwlHdstDUSQAreEmFYFCxb22HEA/JN94nJnFcXqmxMXaBlDwJilL9wdTf/ctmSAj9oBtzvHugxAo4ICIjCCAh4wDgYDVR0PAQH/BAQDAgeAMBMGA1UdJQQMMAoGCCsGAQUFBwMBMAwGA1UdEwEB/wQCMAAwHQYDVR0OBBYEFEGNysKcjMugJoQIgPiSLv+0qRTlMB8GA1UdIwQYMBaAFLlZ8o7PIvCG0zdI/3YUGLqC2FWHMDMGCCsGAQUFBwEBBCcwJTAjBggrBgEFBQcwAoYXaHR0cDovL3llMi5pLmxlbmNyLm9yZy8wIQYDVR0RBBowGIILKi40NDM4MDkuY2OCCTQ0MzgwOS5jYzATBgNVHSAEDDAKMAgGBmeBDAECATAuBgNVHR8EJzAlMCOgIaAfhh1odHRwOi8veWUyLmMubGVuY3Iub3JnLzI3LmNybDCCAQoGCisGAQQB1nkCBAIEgfsEgfgA9gB1AEaiOWfGDbZGh8ZvPfmZlHaTpqYRIIRX1VXn49Ch2bZGAAABoicxxa4AAAQDAEYwRAIgTchJmpe7tVaPXwJrDzSOfM+fDy2IXYgkq2HKqnUpHRgCIDeICcPDu+JBOcSo6E/oKVpbmNd3GWwvRIBoEzMZm9ahAH0AROgi/CurDpLu0On61pZkYCd20Bdg4IkFCckjobA/w38AAAGiJzHF6gAIAAAFACvmWvgEAwBGMEQCIC8svUGm80GnTYWrYQfx+YLdOEONSshGSdhV0JIzs3UIAiB7fcAkSP0beAYat2/wiqOROqW4oXH109PsY3DDrUVcEDAKBggqhkjOPQQDAwNpADBmAjEAnZPMWJtnZVzmxN74DafI2OZLephNkebh2bU8IFzMYkPcAmcQuR7FNi24DP3aWAK6AjEApQFPvwsDkDxKB44FoBdygjmHktDm07LaGsA37d6qgGpSocfk6lWd5nWPSCP+DGKG",
+        "certificate_sha256": "10c1ff08198f2927bebdb3af10578556c2b947e61b35576256dfd60e01cf4682",
+        "cipher": "TLS_AES_256_GCM_SHA384",
+        "host": "443809.cc",
+        "ip": "104.21.46.63",
+        "port": 443,
+        "session": "ea3a4ab1024dfe70e0edb32a97f394859e727d5887f7d5c0441032a72a2c88cd",
+        "version": "TLSv1.3"
+      },
+      "indicator": "domain:443809.cc",
+      "kind": "tls",
+      "observed_at": "2026-12-03T12:43:12.359582+00:00",
+      "recorded_at": "2026-12-03T12:43:12.359582+00:00",
+      "source": "direct-root-probe"
+    },
     "201faa3a21c52fb8daf6f9e4ef1b3963ce78c131cdb80912ee3992f60908042f": {
       "data": {
         "answers": [],
@@ -160400,6 +160460,27 @@
       "observed_at": "2026-11-14T13:50:21.541685+00:00",
       "recorded_at": "2026-11-14T13:50:21.541685+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=123dzocasinobet.com&type=NS"
+    },
+    "22f5ec1c563d68dad0878bf523ab485a0628cb968b357b4fb1af35bb9e14872b": {
+      "data": {
+        "body_bytes": 1284,
+        "body_sha256": "1fbd661d533ca84ae5baf750f5991cb21133fcd98f1248dbee2540f7806ef209",
+        "content_type": "text/html",
+        "fingerprint": "cf2aaf484c17e42adf69289f6a25f8dcb6084e819f593eeadfce437f7ce8d265",
+        "generic": false,
+        "host": "33jl.app",
+        "ip": "104.21.46.63",
+        "port": 443,
+        "server": "cloudflare",
+        "session": "2beb23b26e45c1b36aa3ee641d32a2fdaccfb6e615afda8d2d1f4fca1831af37",
+        "status": 200,
+        "truncated": false
+      },
+      "indicator": "domain:33jl.app",
+      "kind": "http",
+      "observed_at": "2026-12-03T12:43:11.525758+00:00",
+      "recorded_at": "2026-12-03T12:43:11.525758+00:00",
+      "source": "direct-root-probe"
     },
     "22fa0a0aa9642d457456cbf3b822cfe5ec05fa3729e571afadb9e57f7c109ac1": {
       "data": {
@@ -175256,6 +175337,27 @@
       "observed_at": "2026-11-29T15:56:21.806537+00:00",
       "recorded_at": "2026-11-29T15:56:21.806537+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=67h225.com&type=CNAME"
+    },
+    "2cc8bc0241f0bea4e2767c718a0222786d98e10f7349bb67e137e1653d089fd9": {
+      "data": {
+        "body_bytes": 33398,
+        "body_sha256": "da54f0ab1db4a81d262882931841184fddf7e8fb096ef80958f844f7da79433d",
+        "content_type": "text/html",
+        "fingerprint": "e79c238fbe69b918b42164823f092e212b9ea7cd3def874650746961d557617a",
+        "generic": true,
+        "host": "783330.email",
+        "ip": "44.233.250.75",
+        "port": 80,
+        "server": "openresty/1.31.9.1",
+        "session": "aaf4c8a7b0d17d4a6055e9ffd37ba89397b334e8e9f6e717791da0efbe9339ad",
+        "status": 200,
+        "truncated": false
+      },
+      "indicator": "domain:783330.email",
+      "kind": "http",
+      "observed_at": "2026-12-03T12:43:12.657940+00:00",
+      "recorded_at": "2026-12-03T12:43:12.657940+00:00",
+      "source": "direct-root-probe"
     },
     "2cc900fe7836e560b22cd1bfb4e3ca65c65fb73628374036fed57926f3983d4d": {
       "data": {
@@ -193854,6 +193956,24 @@
       "recorded_at": "2026-11-18T16:01:17.043006+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=20bgd11.com&type=NS"
     },
+    "39c40eb510502306cb596b56b42029924a50475a3c93a148a4de328f0063b3ad": {
+      "data": {
+        "authenticated": false,
+        "certificate_der_base64": "MIIDezCCAyCgAwIBAgIRAInnS0Hnm6o8Eyf5CLm8mI8wCgYIKoZIzj0EAwIwOzELMAkGA1UEBhMCVVMxHjAcBgNVBAoTFUdvb2dsZSBUcnVzdCBTZXJ2aWNlczEMMAoGA1UEAxMDV0UxMB4XDTI2MTAyNzE2NDMyN1oXDTI3MDEyNTE3NDExM1owEzERMA8GA1UEAxMIMzNqbC5hcHAwWTATBgcqhkjOPQIBBggqhkjOPQMBBwNCAAS271eSSdLDkfxlNeSVCumtLM54u/HjGLpYxJmPQ8Z8smXpG6uO8CIM32p1cmEQ2KG17kVIVd8ovMTIl2yX+eJWo4ICKzCCAicwDgYDVR0PAQH/BAQDAgeAMBMGA1UdJQQMMAoGCCsGAQUFBwMBMAwGA1UdEwEB/wQCMAAwHQYDVR0OBBYEFLiCym+iFK1Oz+VXvrfWXD/o6v2QMB8GA1UdIwQYMBaAFJB3kjVnxP+ozKnme9mAeXvMk/k4MDUGCCsGAQUFBwEBBCkwJzAlBggrBgEFBQcwAoYZaHR0cDovL2kucGtpLmdvb2cvd2UxLmNydDAfBgNVHREEGDAWgggzM2psLmFwcIIKKi4zM2psLmFwcDATBgNVHSAEDDAKMAgGBmeBDAECATA2BgNVHR8ELzAtMCugKaAnhiVodHRwOi8vYy5wa2kuZ29vZy93ZTEveTM4LVByWmNYVUEuY3JsMIIBCwYKKwYBBAHWeQIEAgSB/ASB+QD3AH4AGouda43XkdHNBUnttgNV1ga2T60w23H+eI8Px8j7xLEAAAGhfnXEzAAIAAAFAA5K9pUEAwBHMEUCIEnkmTwnV3XaOfVaT5kN2wNhu9wvdYWYmezAtN8IKT98AiEA563hK1qONqezMzaiuzdj+7ivnioiTSJbzhNqnUhpVRwAdQDt2uuBXGMhNEm0e+UHeQWr0NkxR8J6xRRrO8WOQ+m2xwAAAaF+dcK0AAAEAwBGMEQCIF4TjWeYXsnIi2HdR1bNKRrZNjR+puVzblo+FfBCJiDWAiB7bA7KHMvum3TwmiAa8bf5m0oM/gsK1t35iuttY9SHQDAKBggqhkjOPQQDAgNJADBGAiEAiRlep7kTX9f0LCskCRbWPtm5RhB/B6ZuMW0oH05PElICIQCvTuO3OzFrfKG2nievBk9tGw+RL51kCQMN9EeTErgF8w==",
+        "certificate_sha256": "0ffb2e9822b7e5cfd2ccdb3c54e86fe02bcab4a7167993c8d106aa2582b184de",
+        "cipher": "TLS_AES_256_GCM_SHA384",
+        "host": "33jl.app",
+        "ip": "104.21.46.63",
+        "port": 443,
+        "session": "2beb23b26e45c1b36aa3ee641d32a2fdaccfb6e615afda8d2d1f4fca1831af37",
+        "version": "TLSv1.3"
+      },
+      "indicator": "domain:33jl.app",
+      "kind": "tls",
+      "observed_at": "2026-12-03T12:43:11.525758+00:00",
+      "recorded_at": "2026-12-03T12:43:11.525758+00:00",
+      "source": "direct-root-probe"
+    },
     "39c5a10af563eccad8d49d77920e935d3a2c13c59b1b02c7338707bfc7b2ec53": {
       "data": {
         "authenticated": false,
@@ -208377,6 +208497,27 @@
       "recorded_at": "2026-11-10T15:18:02.684028+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=6947y.top&type=A"
     },
+    "43ab8c299fc65f2dc3ab7e4ded29828d4346584b24210cb13c75ad89c85c87cc": {
+      "data": {
+        "body_bytes": 0,
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "content_type": "text/html; charset=utf-8",
+        "fingerprint": "9e1e5ad023b35db3f76def5c339fa1bfd30b12fd4273f66ffa6b0f5e9a809800",
+        "generic": false,
+        "host": "2d3.xyz",
+        "ip": "104.21.46.63",
+        "port": 443,
+        "server": "cloudflare",
+        "session": "867ab511b6e50e8b17c8818587ab5782fc9ac64df104da8b8fe27da80eff4c91",
+        "status": 301,
+        "truncated": false
+      },
+      "indicator": "domain:2d3.xyz",
+      "kind": "http",
+      "observed_at": "2026-12-03T12:43:07.595307+00:00",
+      "recorded_at": "2026-12-03T12:43:07.595307+00:00",
+      "source": "direct-root-probe"
+    },
     "43ac5a541c2699a856bcf3aaed31164ab393d09649b029049cd27ea90d9a6687": {
       "data": {
         "answers": [
@@ -222869,6 +223010,27 @@
       "recorded_at": "2026-11-13T14:57:44.052072+00:00",
       "source": "direct-root-probe"
     },
+    "4dedc4668e3d936dfc2574a3847e6a8da59833de5b570058519d9148053f87fd": {
+      "data": {
+        "body_bytes": 37618,
+        "body_sha256": "e6dc9491c117880015b270f2c6706e4bedff31f7cc89e97f01dc47dbaef0c29f",
+        "content_type": "text/html; charset=utf-8",
+        "fingerprint": "477eedea2645e2ef404c22d05ac1fb7a15ef619c0061b044b3c5414bb0c7de8f",
+        "generic": false,
+        "host": "www.2d3.xyz",
+        "ip": "104.21.46.63",
+        "port": 443,
+        "server": "cloudflare",
+        "session": "6b14b68b5c90afe799a09442b7befe98b08f6ae2b79b794da5848fae1587f534",
+        "status": 200,
+        "truncated": false
+      },
+      "indicator": "domain:www.2d3.xyz",
+      "kind": "http",
+      "observed_at": "2026-12-03T12:43:07.595307+00:00",
+      "recorded_at": "2026-12-03T12:43:07.595307+00:00",
+      "source": "direct-root-probe"
+    },
     "4df213023c4c8defbbedcd36a2c7bcf989b0b73ebba58c9bb4c64f3aacdf5e2e": {
       "data": {
         "answers": [
@@ -226780,6 +226942,24 @@
       "kind": "http",
       "observed_at": "2026-11-13T14:59:36.460587+00:00",
       "recorded_at": "2026-11-13T14:59:36.460587+00:00",
+      "source": "direct-root-probe"
+    },
+    "50963dee2e88931b84991936ddbb5e9cf673c768ebfcb287ae4328a755f0a03f": {
+      "data": {
+        "authenticated": false,
+        "certificate_der_base64": "MIIDdzCCAx6gAwIBAgIQJlSkysYsg6ITddNlbccC5DAKBggqhkjOPQQDAjA7MQswCQYDVQQGEwJVUzEeMBwGA1UEChMVR29vZ2xlIFRydXN0IFNlcnZpY2VzMQwwCgYDVQQDEwNXRTEwHhcNMjYxMTI1MTYxOTIwWhcNMjcwMjIzMTcxNzU0WjASMRAwDgYDVQQDEwcyZDMueHl6MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAExOE64QceCvncQZDDnBuf59AOzD/cjGajeCQp1jJ79UJS2qPGHsqbAR0VUM1guMDhVa8NsVNTO2QjYGyDMVPNhKOCAiswggInMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDATAMBgNVHRMBAf8EAjAAMB0GA1UdDgQWBBTf3kdrE6JtYpg9NzYPxH8LqaUF7jAfBgNVHSMEGDAWgBSQd5I1Z8T/qMyp5nvZgHl7zJP5ODA1BggrBgEFBQcBAQQpMCcwJQYIKwYBBQUHMAKGGWh0dHA6Ly9pLnBraS5nb29nL3dlMS5jcnQwHQYDVR0RBBYwFIIHMmQzLnh5eoIJKi4yZDMueHl6MBMGA1UdIAQMMAowCAYGZ4EMAQIBMDYGA1UdHwQvMC0wK6ApoCeGJWh0dHA6Ly9jLnBraS5nb29nL3dlMS9qcXFWTUVNM1U5ay5jcmwwggENBgorBgEEAdZ5AgQCBIH+BIH7APkAdwAAGl0aHC2TdbZIVXj4L3Ghrm7vOX0pfIrjFXvK3uGgHgAAAaITuBciAAAEAwBIMEYCIQDpfRl72QH5DHhB5ayV3CfVEzq/ftRyuHhIdCSneWSHswIhALrOMtRFYNgdyBSWDuv0we4FM2COT4fLdjaDTTg9GbxkAH4AWW5sM4aUsllyolbIoOjdkEp26Ag92oc7AQg4KBQ87lkAAAGiE7gXmwAIAAAFADCjWhgEAwBHMEUCIQChJCAoAb50OoAwExkjMksLV9XwRPsekyXk0nfHf3K73gIgc0di/UljhTSzQ0tT6+foJ59QStyAZs1z89cmLcS0vuYwCgYIKoZIzj0EAwIDRwAwRAIgFMcvGG+Bj/cAAPsvvpcyHRkbPWKu9poZjEX35nsP8aACIAg9tu1FKAF5Cv8j+2Z7i/sjCBOk8O9DSuWCvnjvnihm",
+        "certificate_sha256": "1c6264454275f0fc0a2f9d1b0e9aff5e8e48867c36e9f8814db81d6674f9740e",
+        "cipher": "ECDHE-ECDSA-AES128-GCM-SHA256",
+        "host": "2d3.xyz",
+        "ip": "104.21.46.63",
+        "port": 443,
+        "session": "867ab511b6e50e8b17c8818587ab5782fc9ac64df104da8b8fe27da80eff4c91",
+        "version": "TLSv1.2"
+      },
+      "indicator": "domain:2d3.xyz",
+      "kind": "tls",
+      "observed_at": "2026-12-03T12:43:07.595307+00:00",
+      "recorded_at": "2026-12-03T12:43:07.595307+00:00",
       "source": "direct-root-probe"
     },
     "50ac5304a811357ab40cdb44256a0dc7d7c7835cf3bcdec7da10c930e95657d5": {
@@ -246120,6 +246300,27 @@
       "observed_at": "2026-11-12T15:38:58.342411+00:00",
       "recorded_at": "2026-11-12T15:38:58.342411+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=1ban.cc&type=AAAA"
+    },
+    "5ed6d5971001b76f21acf51c533d1d2f15b12649bfb49c0d25bad1a8d7cdce64": {
+      "data": {
+        "body_bytes": 37618,
+        "body_sha256": "e6dc9491c117880015b270f2c6706e4bedff31f7cc89e97f01dc47dbaef0c29f",
+        "content_type": "text/html; charset=utf-8",
+        "fingerprint": "477eedea2645e2ef404c22d05ac1fb7a15ef619c0061b044b3c5414bb0c7de8f",
+        "generic": false,
+        "host": "www.2d3.xyz",
+        "ip": "104.21.46.63",
+        "port": 443,
+        "server": "cloudflare",
+        "session": "37da682364b52350f77b44a54eea6f98b575d0a91bec03e0dfbe1e1f479b997a",
+        "status": 200,
+        "truncated": false
+      },
+      "indicator": "domain:www.2d3.xyz",
+      "kind": "http",
+      "observed_at": "2026-12-03T12:43:07.595307+00:00",
+      "recorded_at": "2026-12-03T12:43:07.595307+00:00",
+      "source": "direct-root-probe"
     },
     "5ed98696126ffd00932f97cb1dcc46081ad1801a76289b9881bcdf1e1237c20a": {
       "data": {
@@ -297698,6 +297899,24 @@
       "recorded_at": "2026-11-28T15:51:49.538983+00:00",
       "source": "direct-root-probe"
     },
+    "8305d86ec2c62c9f8e74b3310a93dd2b43d8a7fa850f8b3fef601fd9420997a9": {
+      "data": {
+        "authenticated": false,
+        "certificate_der_base64": "MIIDdzCCAx6gAwIBAgIQJlSkysYsg6ITddNlbccC5DAKBggqhkjOPQQDAjA7MQswCQYDVQQGEwJVUzEeMBwGA1UEChMVR29vZ2xlIFRydXN0IFNlcnZpY2VzMQwwCgYDVQQDEwNXRTEwHhcNMjYxMTI1MTYxOTIwWhcNMjcwMjIzMTcxNzU0WjASMRAwDgYDVQQDEwcyZDMueHl6MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAExOE64QceCvncQZDDnBuf59AOzD/cjGajeCQp1jJ79UJS2qPGHsqbAR0VUM1guMDhVa8NsVNTO2QjYGyDMVPNhKOCAiswggInMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDATAMBgNVHRMBAf8EAjAAMB0GA1UdDgQWBBTf3kdrE6JtYpg9NzYPxH8LqaUF7jAfBgNVHSMEGDAWgBSQd5I1Z8T/qMyp5nvZgHl7zJP5ODA1BggrBgEFBQcBAQQpMCcwJQYIKwYBBQUHMAKGGWh0dHA6Ly9pLnBraS5nb29nL3dlMS5jcnQwHQYDVR0RBBYwFIIHMmQzLnh5eoIJKi4yZDMueHl6MBMGA1UdIAQMMAowCAYGZ4EMAQIBMDYGA1UdHwQvMC0wK6ApoCeGJWh0dHA6Ly9jLnBraS5nb29nL3dlMS9qcXFWTUVNM1U5ay5jcmwwggENBgorBgEEAdZ5AgQCBIH+BIH7APkAdwAAGl0aHC2TdbZIVXj4L3Ghrm7vOX0pfIrjFXvK3uGgHgAAAaITuBciAAAEAwBIMEYCIQDpfRl72QH5DHhB5ayV3CfVEzq/ftRyuHhIdCSneWSHswIhALrOMtRFYNgdyBSWDuv0we4FM2COT4fLdjaDTTg9GbxkAH4AWW5sM4aUsllyolbIoOjdkEp26Ag92oc7AQg4KBQ87lkAAAGiE7gXmwAIAAAFADCjWhgEAwBHMEUCIQChJCAoAb50OoAwExkjMksLV9XwRPsekyXk0nfHf3K73gIgc0di/UljhTSzQ0tT6+foJ59QStyAZs1z89cmLcS0vuYwCgYIKoZIzj0EAwIDRwAwRAIgFMcvGG+Bj/cAAPsvvpcyHRkbPWKu9poZjEX35nsP8aACIAg9tu1FKAF5Cv8j+2Z7i/sjCBOk8O9DSuWCvnjvnihm",
+        "certificate_sha256": "1c6264454275f0fc0a2f9d1b0e9aff5e8e48867c36e9f8814db81d6674f9740e",
+        "cipher": "ECDHE-ECDSA-AES128-GCM-SHA256",
+        "host": "2d3.xyz",
+        "ip": "104.21.46.63",
+        "port": 443,
+        "session": "e23b8e4597976f98821c1311191bc91f3e3b3bb8c7d5d5ebb764080996337c62",
+        "version": "TLSv1.2"
+      },
+      "indicator": "domain:2d3.xyz",
+      "kind": "tls",
+      "observed_at": "2026-12-03T12:43:07.595307+00:00",
+      "recorded_at": "2026-12-03T12:43:07.595307+00:00",
+      "source": "direct-root-probe"
+    },
     "830844ea549b020818223c002fc51a5856e0e6dfd8c8e21d2a69d7f447898694": {
       "data": {
         "answers": [],
@@ -317411,6 +317630,24 @@
       "recorded_at": "2026-11-14T13:52:24.788364+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=888winsh.com&type=NS"
     },
+    "90a3a752113e3500c9349717a4eef795676faf5e4c2342fee1fbc1e6603e9da1": {
+      "data": {
+        "authenticated": false,
+        "certificate_der_base64": "MIIDdzCCAx6gAwIBAgIQJlSkysYsg6ITddNlbccC5DAKBggqhkjOPQQDAjA7MQswCQYDVQQGEwJVUzEeMBwGA1UEChMVR29vZ2xlIFRydXN0IFNlcnZpY2VzMQwwCgYDVQQDEwNXRTEwHhcNMjYxMTI1MTYxOTIwWhcNMjcwMjIzMTcxNzU0WjASMRAwDgYDVQQDEwcyZDMueHl6MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAExOE64QceCvncQZDDnBuf59AOzD/cjGajeCQp1jJ79UJS2qPGHsqbAR0VUM1guMDhVa8NsVNTO2QjYGyDMVPNhKOCAiswggInMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDATAMBgNVHRMBAf8EAjAAMB0GA1UdDgQWBBTf3kdrE6JtYpg9NzYPxH8LqaUF7jAfBgNVHSMEGDAWgBSQd5I1Z8T/qMyp5nvZgHl7zJP5ODA1BggrBgEFBQcBAQQpMCcwJQYIKwYBBQUHMAKGGWh0dHA6Ly9pLnBraS5nb29nL3dlMS5jcnQwHQYDVR0RBBYwFIIHMmQzLnh5eoIJKi4yZDMueHl6MBMGA1UdIAQMMAowCAYGZ4EMAQIBMDYGA1UdHwQvMC0wK6ApoCeGJWh0dHA6Ly9jLnBraS5nb29nL3dlMS9qcXFWTUVNM1U5ay5jcmwwggENBgorBgEEAdZ5AgQCBIH+BIH7APkAdwAAGl0aHC2TdbZIVXj4L3Ghrm7vOX0pfIrjFXvK3uGgHgAAAaITuBciAAAEAwBIMEYCIQDpfRl72QH5DHhB5ayV3CfVEzq/ftRyuHhIdCSneWSHswIhALrOMtRFYNgdyBSWDuv0we4FM2COT4fLdjaDTTg9GbxkAH4AWW5sM4aUsllyolbIoOjdkEp26Ag92oc7AQg4KBQ87lkAAAGiE7gXmwAIAAAFADCjWhgEAwBHMEUCIQChJCAoAb50OoAwExkjMksLV9XwRPsekyXk0nfHf3K73gIgc0di/UljhTSzQ0tT6+foJ59QStyAZs1z89cmLcS0vuYwCgYIKoZIzj0EAwIDRwAwRAIgFMcvGG+Bj/cAAPsvvpcyHRkbPWKu9poZjEX35nsP8aACIAg9tu1FKAF5Cv8j+2Z7i/sjCBOk8O9DSuWCvnjvnihm",
+        "certificate_sha256": "1c6264454275f0fc0a2f9d1b0e9aff5e8e48867c36e9f8814db81d6674f9740e",
+        "cipher": "ECDHE-ECDSA-AES128-GCM-SHA256",
+        "host": "www.2d3.xyz",
+        "ip": "104.21.46.63",
+        "port": 443,
+        "session": "37da682364b52350f77b44a54eea6f98b575d0a91bec03e0dfbe1e1f479b997a",
+        "version": "TLSv1.2"
+      },
+      "indicator": "domain:www.2d3.xyz",
+      "kind": "tls",
+      "observed_at": "2026-12-03T12:43:07.595307+00:00",
+      "recorded_at": "2026-12-03T12:43:07.595307+00:00",
+      "source": "direct-root-probe"
+    },
     "90aab41a6a84ee0cf5eab44800bab749ebc39a81d82f79bf42de8921e0845e99": {
       "data": {
         "error": "CalledProcessError",
@@ -325397,6 +325634,27 @@
       "observed_at": "2026-11-19T16:07:25.999375+00:00",
       "recorded_at": "2026-11-19T16:07:25.999375+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=10655889.com&type=A"
+    },
+    "968895f49d2c423b766b65049aa9450a999458a55cbb450beb43bd2c4ce9baa6": {
+      "data": {
+        "body_bytes": 167,
+        "body_sha256": "446a6087825fa73eadb045e5a2e9e2adf7df241b571228187728191d961dda1f",
+        "content_type": "text/html; charset=UTF-8",
+        "fingerprint": "e80f40ec6eae96ddda9eda95bcb6ace9f522491dd6437f1c826d99e2dc675f2e",
+        "generic": false,
+        "host": "443809.cc",
+        "ip": "104.21.46.63",
+        "port": 443,
+        "server": "cloudflare",
+        "session": "ea3a4ab1024dfe70e0edb32a97f394859e727d5887f7d5c0441032a72a2c88cd",
+        "status": 301,
+        "truncated": false
+      },
+      "indicator": "domain:443809.cc",
+      "kind": "http",
+      "observed_at": "2026-12-03T12:43:12.359582+00:00",
+      "recorded_at": "2026-12-03T12:43:12.359582+00:00",
+      "source": "direct-root-probe"
     },
     "96926d0732749ed1adea1ee8ddd75f37799bffaf03270daba1dcc3003205bd62": {
       "data": {
@@ -341820,6 +342078,27 @@
       "kind": "http",
       "observed_at": "2026-11-25T17:40:39.072840+00:00",
       "recorded_at": "2026-11-25T17:40:39.072840+00:00",
+      "source": "direct-root-probe"
+    },
+    "a290ed0b02633a48057bd6a7ca947d8d5631186df599be72225bc0cba1582396": {
+      "data": {
+        "body_bytes": 167,
+        "body_sha256": "446a6087825fa73eadb045e5a2e9e2adf7df241b571228187728191d961dda1f",
+        "content_type": "text/html; charset=UTF-8",
+        "fingerprint": "e80f40ec6eae96ddda9eda95bcb6ace9f522491dd6437f1c826d99e2dc675f2e",
+        "generic": false,
+        "host": "2d3.xyz",
+        "ip": "104.21.46.63",
+        "port": 80,
+        "server": "cloudflare",
+        "session": "de2228ac5dba1931c694e1af31cc200c19f97883fdd1d7cf5bbdf96b91f28248",
+        "status": 301,
+        "truncated": false
+      },
+      "indicator": "domain:2d3.xyz",
+      "kind": "http",
+      "observed_at": "2026-12-03T12:43:07.595307+00:00",
+      "recorded_at": "2026-12-03T12:43:07.595307+00:00",
       "source": "direct-root-probe"
     },
     "a2913b54fd1b87d195e200928bcdb8545e4cdbdcfb76dc127cc3f90a0923e690": {
@@ -377941,6 +378220,27 @@
       "recorded_at": "2026-11-13T14:58:21.321812+00:00",
       "source": "direct-root-probe"
     },
+    "bb5ab5456c982e61771cf5b3cf2b1b22ecb564cf574fdee96649e14dd5f10f12": {
+      "data": {
+        "body_bytes": 167,
+        "body_sha256": "446a6087825fa73eadb045e5a2e9e2adf7df241b571228187728191d961dda1f",
+        "content_type": "text/html; charset=UTF-8",
+        "fingerprint": "e80f40ec6eae96ddda9eda95bcb6ace9f522491dd6437f1c826d99e2dc675f2e",
+        "generic": false,
+        "host": "www.2d3.xyz",
+        "ip": "104.21.46.63",
+        "port": 80,
+        "server": "cloudflare",
+        "session": "d075c49046b1225057ee06c844f88560f2d2ef9e095168c831754413addeecf3",
+        "status": 301,
+        "truncated": false
+      },
+      "indicator": "domain:www.2d3.xyz",
+      "kind": "http",
+      "observed_at": "2026-12-03T12:43:07.595307+00:00",
+      "recorded_at": "2026-12-03T12:43:07.595307+00:00",
+      "source": "direct-root-probe"
+    },
     "bb5e87d808787619bd0c9d065bd94a548a171899790e3cdc38649be7d2031ec1": {
       "data": {
         "answers": [],
@@ -392464,6 +392764,27 @@
       "kind": "tls",
       "observed_at": "2026-11-28T15:51:56.849459+00:00",
       "recorded_at": "2026-11-28T15:51:56.849459+00:00",
+      "source": "direct-root-probe"
+    },
+    "c4a1d0dfca3f4a0dd5f5917ef03c88b56902dd98db7026471a9a3a3bd92c4e04": {
+      "data": {
+        "body_bytes": 670,
+        "body_sha256": "5f27dd4ea72d175afad15c04cd601a5d69d720a36846724ede991b2a9502a9f4",
+        "content_type": "text/html; charset=iso-8859-1",
+        "fingerprint": "452a2dd26fdc77cae99583743bcc5172af69161a9f26008a2eda18e457bdd1fc",
+        "generic": false,
+        "host": "33jl.app",
+        "ip": "104.21.46.63",
+        "port": 80,
+        "server": "cloudflare",
+        "session": "9a03179dfa06151a8fc9b4b6ed6082d90c257c2192d33f8a50ad2a784c74b4ae",
+        "status": 301,
+        "truncated": false
+      },
+      "indicator": "domain:33jl.app",
+      "kind": "http",
+      "observed_at": "2026-12-03T12:43:11.525758+00:00",
+      "recorded_at": "2026-12-03T12:43:11.525758+00:00",
       "source": "direct-root-probe"
     },
     "c4a458dd7d2ee7373034f494ac590f79ef514ec39c3665b8c3a555ce04c0202a": {
@@ -418413,6 +418734,27 @@
       "recorded_at": "2026-11-03T13:45:42.898961+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=tridentagreeably.com&type=NS"
     },
+    "d7bafc0bea0743fffad622c3ac34a6b63622bf65578cd6825e4b1fb0f5d07bc9": {
+      "data": {
+        "body_bytes": 47,
+        "body_sha256": "926448a04663feccf32f4b4379a53f3324402a11d723e94cdfd5fccec4e7206b",
+        "content_type": "text/html; charset=utf-8",
+        "fingerprint": "0a327f23c76b1f309362a6514a83a998b1918d0fb04f922f8db0d85885a54f48",
+        "generic": false,
+        "host": "2025eaca.com",
+        "ip": "104.21.46.63",
+        "port": 80,
+        "server": "cloudflare",
+        "session": "099f582e8f0bbe282fc9c842ce211adec6a14d87b46045a7fccf531f009b98dc",
+        "status": 302,
+        "truncated": false
+      },
+      "indicator": "domain:2025eaca.com",
+      "kind": "http",
+      "observed_at": "2026-12-03T12:43:02.067048+00:00",
+      "recorded_at": "2026-12-03T12:43:02.067048+00:00",
+      "source": "direct-root-probe"
+    },
     "d7bd428f4698233f54161bbb1ad424912697d820382aef616736a2ca3a1a2d2a": {
       "data": {
         "authenticated": false,
@@ -424850,6 +425192,27 @@
       "recorded_at": "2026-11-13T14:57:40.098972+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=22job.pro&type=A"
     },
+    "dc7222f1052642248071e8f7041325c9c5e6986b40596b614b8c5785621fb474": {
+      "data": {
+        "body_bytes": 167,
+        "body_sha256": "446a6087825fa73eadb045e5a2e9e2adf7df241b571228187728191d961dda1f",
+        "content_type": "text/html; charset=UTF-8",
+        "fingerprint": "e80f40ec6eae96ddda9eda95bcb6ace9f522491dd6437f1c826d99e2dc675f2e",
+        "generic": false,
+        "host": "443809.cc",
+        "ip": "104.21.46.63",
+        "port": 80,
+        "server": "cloudflare",
+        "session": "33ceb1991905dbfac5fa5f6d6e0fa265bfab3e1818a5ceaa44b634fa6a77e7e7",
+        "status": 301,
+        "truncated": false
+      },
+      "indicator": "domain:443809.cc",
+      "kind": "http",
+      "observed_at": "2026-12-03T12:43:12.359582+00:00",
+      "recorded_at": "2026-12-03T12:43:12.359582+00:00",
+      "source": "direct-root-probe"
+    },
     "dc73d93c19ada0310c4197e2f23662c925b284a0f8c8f2f37f5e7e19dbbd48ab": {
       "data": {
         "answers": [
@@ -426463,6 +426826,27 @@
       "kind": "http",
       "observed_at": "2026-11-15T14:22:33.530579+00:00",
       "recorded_at": "2026-11-15T14:22:33.530579+00:00",
+      "source": "direct-root-probe"
+    },
+    "dd6c24d1bc1f516ac24abf1502956d1d46f433b7d2b7c0f0e4b5dd0b7dfff3e6": {
+      "data": {
+        "body_bytes": 167,
+        "body_sha256": "446a6087825fa73eadb045e5a2e9e2adf7df241b571228187728191d961dda1f",
+        "content_type": "text/html; charset=UTF-8",
+        "fingerprint": "e80f40ec6eae96ddda9eda95bcb6ace9f522491dd6437f1c826d99e2dc675f2e",
+        "generic": false,
+        "host": "www.2d3.xyz",
+        "ip": "104.21.46.63",
+        "port": 80,
+        "server": "cloudflare",
+        "session": "37cfae36f82ff26eff45d0c35afbccfe5cfa2d62375687fcab504328572a8834",
+        "status": 301,
+        "truncated": false
+      },
+      "indicator": "domain:www.2d3.xyz",
+      "kind": "http",
+      "observed_at": "2026-12-03T12:43:07.595307+00:00",
+      "recorded_at": "2026-12-03T12:43:07.595307+00:00",
       "source": "direct-root-probe"
     },
     "dd6f83fb3b782a73b0c9bcc3bd52df4f72e7b2ecdc5adda68a2acb4016a2935b": {
@@ -432151,6 +432535,17 @@
       "observed_at": "2026-11-10T15:15:57.934404+00:00",
       "recorded_at": "2026-11-10T15:15:57.934404+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=192168o1.cc&type=NS"
+    },
+    "e0f1a295525d1c89b9559de506ebeed5fe1bb37af86586c2bf675359c50d7bb0": {
+      "data": {
+        "error": "AbsoluteDeadline",
+        "target": "783330.email"
+      },
+      "indicator": "domain:783330.email",
+      "kind": "measurement-error",
+      "observed_at": null,
+      "recorded_at": "2026-12-03T12:43:12.657940+00:00",
+      "source": "direct-root-probe"
     },
     "e0f8f55748aa6e56a02fe22b38667c7b842fdd556d049a2c39faa5c938573e41": {
       "data": {
@@ -455379,6 +455774,24 @@
       "recorded_at": "2026-11-10T15:15:25.421193+00:00",
       "source": "https://cloudflare-dns.com/dns-query?name=020tt.com&type=NS"
     },
+    "f0fea80b2088400daf599d3638886c42cb418a73ceb1ab8a5218c173fd2579b2": {
+      "data": {
+        "authenticated": false,
+        "certificate_der_base64": "MIIDdzCCAx6gAwIBAgIQJlSkysYsg6ITddNlbccC5DAKBggqhkjOPQQDAjA7MQswCQYDVQQGEwJVUzEeMBwGA1UEChMVR29vZ2xlIFRydXN0IFNlcnZpY2VzMQwwCgYDVQQDEwNXRTEwHhcNMjYxMTI1MTYxOTIwWhcNMjcwMjIzMTcxNzU0WjASMRAwDgYDVQQDEwcyZDMueHl6MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAExOE64QceCvncQZDDnBuf59AOzD/cjGajeCQp1jJ79UJS2qPGHsqbAR0VUM1guMDhVa8NsVNTO2QjYGyDMVPNhKOCAiswggInMA4GA1UdDwEB/wQEAwIHgDATBgNVHSUEDDAKBggrBgEFBQcDATAMBgNVHRMBAf8EAjAAMB0GA1UdDgQWBBTf3kdrE6JtYpg9NzYPxH8LqaUF7jAfBgNVHSMEGDAWgBSQd5I1Z8T/qMyp5nvZgHl7zJP5ODA1BggrBgEFBQcBAQQpMCcwJQYIKwYBBQUHMAKGGWh0dHA6Ly9pLnBraS5nb29nL3dlMS5jcnQwHQYDVR0RBBYwFIIHMmQzLnh5eoIJKi4yZDMueHl6MBMGA1UdIAQMMAowCAYGZ4EMAQIBMDYGA1UdHwQvMC0wK6ApoCeGJWh0dHA6Ly9jLnBraS5nb29nL3dlMS9qcXFWTUVNM1U5ay5jcmwwggENBgorBgEEAdZ5AgQCBIH+BIH7APkAdwAAGl0aHC2TdbZIVXj4L3Ghrm7vOX0pfIrjFXvK3uGgHgAAAaITuBciAAAEAwBIMEYCIQDpfRl72QH5DHhB5ayV3CfVEzq/ftRyuHhIdCSneWSHswIhALrOMtRFYNgdyBSWDuv0we4FM2COT4fLdjaDTTg9GbxkAH4AWW5sM4aUsllyolbIoOjdkEp26Ag92oc7AQg4KBQ87lkAAAGiE7gXmwAIAAAFADCjWhgEAwBHMEUCIQChJCAoAb50OoAwExkjMksLV9XwRPsekyXk0nfHf3K73gIgc0di/UljhTSzQ0tT6+foJ59QStyAZs1z89cmLcS0vuYwCgYIKoZIzj0EAwIDRwAwRAIgFMcvGG+Bj/cAAPsvvpcyHRkbPWKu9poZjEX35nsP8aACIAg9tu1FKAF5Cv8j+2Z7i/sjCBOk8O9DSuWCvnjvnihm",
+        "certificate_sha256": "1c6264454275f0fc0a2f9d1b0e9aff5e8e48867c36e9f8814db81d6674f9740e",
+        "cipher": "ECDHE-ECDSA-AES128-GCM-SHA256",
+        "host": "www.2d3.xyz",
+        "ip": "104.21.46.63",
+        "port": 443,
+        "session": "6b14b68b5c90afe799a09442b7befe98b08f6ae2b79b794da5848fae1587f534",
+        "version": "TLSv1.2"
+      },
+      "indicator": "domain:www.2d3.xyz",
+      "kind": "tls",
+      "observed_at": "2026-12-03T12:43:07.595307+00:00",
+      "recorded_at": "2026-12-03T12:43:07.595307+00:00",
+      "source": "direct-root-probe"
+    },
     "f101fdfbc1bc5074dee3ea269bd05292442112153474323a14215d95db779e4a": {
       "data": {
         "authenticated": false,
@@ -461742,6 +462155,27 @@
       "kind": "tls",
       "observed_at": "2026-11-16T16:29:53.511184+00:00",
       "recorded_at": "2026-11-16T16:29:53.511184+00:00",
+      "source": "direct-root-probe"
+    },
+    "f5d4b8eeabdb44bc2be25015ce1d91a4ae54d0ed727a35e9b7442a5d5c6665f3": {
+      "data": {
+        "body_bytes": 0,
+        "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "content_type": "text/html; charset=utf-8",
+        "fingerprint": "9e1e5ad023b35db3f76def5c339fa1bfd30b12fd4273f66ffa6b0f5e9a809800",
+        "generic": false,
+        "host": "2d3.xyz",
+        "ip": "104.21.46.63",
+        "port": 443,
+        "server": "cloudflare",
+        "session": "e23b8e4597976f98821c1311191bc91f3e3b3bb8c7d5d5ebb764080996337c62",
+        "status": 301,
+        "truncated": false
+      },
+      "indicator": "domain:2d3.xyz",
+      "kind": "http",
+      "observed_at": "2026-12-03T12:43:07.595307+00:00",
+      "recorded_at": "2026-12-03T12:43:07.595307+00:00",
       "source": "direct-root-probe"
     },
     "f5d887324b6d9b55e35d5b1b12abfb46b06108984e6dcf69683e75840f5ecea0": {
@@ -477826,12 +478260,6 @@
       ]
     },
     {
-      "target": "domain:2d3.xyz",
-      "tasks": [
-        "measure"
-      ]
-    },
-    {
       "target": "domain:33jl.app",
       "tasks": [
         "measure"
@@ -477919,165 +478347,216 @@
       "target": "domain:amicoaiuto.com",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:amideasiest.net",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:amorematerno.net",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:amperagechasing.net",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:amplifiedsound.net",
       "tasks": [
-        "ct"
+        "ct",
+        "urlscan",
+        "dns",
+        "measure"
       ]
     },
     {
       "target": "domain:amplypsychic.net",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:amusablefloss.org",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:ancienthistory.xyz",
       "tasks": [
-        "ct"
+        "ct",
+        "urlscan",
+        "dns",
+        "measure"
       ]
     },
     {
       "target": "domain:ancientmystified.link",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:and.retardrattle.website",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:android-apps.tech",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:android-core.org",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:android-updates.net",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:androidcheckupdate.com",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:androidsensorfirmware.net",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:aneurismcharbroil.com",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:angelfishseltzer.net",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:angelicabags.net",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:anglerregroup.net",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:anglesyen.org",
       "tasks": [
-        "ct"
+        "ct",
+        "urlscan",
+        "dns",
+        "measure"
       ]
     },
     {
       "target": "domain:angryheaps.link",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:animalcrushable.net",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:annuitygrove.net",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
       "target": "domain:annuityguts.net",
       "tasks": [
         "ct",
-        "measure"
+        "measure",
+        "urlscan",
+        "dns"
       ]
     },
     {
@@ -589044,6 +589523,126 @@
       "from": "domain:ube.gr.com",
       "kind": "connected-ip",
       "to": "ip:104.219.250.37"
+    },
+    {
+      "evidence": "d7bafc0bea0743fffad622c3ac34a6b63622bf65578cd6825e4b1fb0f5d07bc9",
+      "from": "domain:2025eaca.com",
+      "kind": "connected-ip",
+      "to": "ip:104.21.46.63"
+    },
+    {
+      "evidence": "14b43f0efa462e656e3a36ec88e0128d6053e694e99dda5b2d737183e0a723fd",
+      "from": "domain:www.2025eaca.com",
+      "kind": "connected-ip",
+      "to": "ip:104.21.46.63"
+    },
+    {
+      "evidence": "a290ed0b02633a48057bd6a7ca947d8d5631186df599be72225bc0cba1582396",
+      "from": "domain:2d3.xyz",
+      "kind": "connected-ip",
+      "to": "ip:104.21.46.63"
+    },
+    {
+      "evidence": "8305d86ec2c62c9f8e74b3310a93dd2b43d8a7fa850f8b3fef601fd9420997a9",
+      "from": "domain:2d3.xyz",
+      "kind": "connected-ip",
+      "to": "ip:104.21.46.63"
+    },
+    {
+      "evidence": "f5d4b8eeabdb44bc2be25015ce1d91a4ae54d0ed727a35e9b7442a5d5c6665f3",
+      "from": "domain:2d3.xyz",
+      "kind": "connected-ip",
+      "to": "ip:104.21.46.63"
+    },
+    {
+      "evidence": "dd6c24d1bc1f516ac24abf1502956d1d46f433b7d2b7c0f0e4b5dd0b7dfff3e6",
+      "from": "domain:www.2d3.xyz",
+      "kind": "connected-ip",
+      "to": "ip:104.21.46.63"
+    },
+    {
+      "evidence": "f0fea80b2088400daf599d3638886c42cb418a73ceb1ab8a5218c173fd2579b2",
+      "from": "domain:www.2d3.xyz",
+      "kind": "connected-ip",
+      "to": "ip:104.21.46.63"
+    },
+    {
+      "evidence": "4dedc4668e3d936dfc2574a3847e6a8da59833de5b570058519d9148053f87fd",
+      "from": "domain:www.2d3.xyz",
+      "kind": "connected-ip",
+      "to": "ip:104.21.46.63"
+    },
+    {
+      "evidence": "50963dee2e88931b84991936ddbb5e9cf673c768ebfcb287ae4328a755f0a03f",
+      "from": "domain:2d3.xyz",
+      "kind": "connected-ip",
+      "to": "ip:104.21.46.63"
+    },
+    {
+      "evidence": "43ab8c299fc65f2dc3ab7e4ded29828d4346584b24210cb13c75ad89c85c87cc",
+      "from": "domain:2d3.xyz",
+      "kind": "connected-ip",
+      "to": "ip:104.21.46.63"
+    },
+    {
+      "evidence": "bb5ab5456c982e61771cf5b3cf2b1b22ecb564cf574fdee96649e14dd5f10f12",
+      "from": "domain:www.2d3.xyz",
+      "kind": "connected-ip",
+      "to": "ip:104.21.46.63"
+    },
+    {
+      "evidence": "90a3a752113e3500c9349717a4eef795676faf5e4c2342fee1fbc1e6603e9da1",
+      "from": "domain:www.2d3.xyz",
+      "kind": "connected-ip",
+      "to": "ip:104.21.46.63"
+    },
+    {
+      "evidence": "5ed6d5971001b76f21acf51c533d1d2f15b12649bfb49c0d25bad1a8d7cdce64",
+      "from": "domain:www.2d3.xyz",
+      "kind": "connected-ip",
+      "to": "ip:104.21.46.63"
+    },
+    {
+      "evidence": "c4a1d0dfca3f4a0dd5f5917ef03c88b56902dd98db7026471a9a3a3bd92c4e04",
+      "from": "domain:33jl.app",
+      "kind": "connected-ip",
+      "to": "ip:104.21.46.63"
+    },
+    {
+      "evidence": "39c40eb510502306cb596b56b42029924a50475a3c93a148a4de328f0063b3ad",
+      "from": "domain:33jl.app",
+      "kind": "connected-ip",
+      "to": "ip:104.21.46.63"
+    },
+    {
+      "evidence": "22f5ec1c563d68dad0878bf523ab485a0628cb968b357b4fb1af35bb9e14872b",
+      "from": "domain:33jl.app",
+      "kind": "connected-ip",
+      "to": "ip:104.21.46.63"
+    },
+    {
+      "evidence": "dc7222f1052642248071e8f7041325c9c5e6986b40596b614b8c5785621fb474",
+      "from": "domain:443809.cc",
+      "kind": "connected-ip",
+      "to": "ip:104.21.46.63"
+    },
+    {
+      "evidence": "201ebd96c22da3d43bed753f1ea751b525c0a72690e0b3a79b1b4e2868c21e17",
+      "from": "domain:443809.cc",
+      "kind": "connected-ip",
+      "to": "ip:104.21.46.63"
+    },
+    {
+      "evidence": "968895f49d2c423b766b65049aa9450a999458a55cbb450beb43bd2c4ce9baa6",
+      "from": "domain:443809.cc",
+      "kind": "connected-ip",
+      "to": "ip:104.21.46.63"
+    },
+    {
+      "evidence": "2cc8bc0241f0bea4e2767c718a0222786d98e10f7349bb67e137e1653d089fd9",
+      "from": "domain:783330.email",
+      "kind": "connected-ip",
+      "to": "ip:44.233.250.75"
     }
   ],
   "version": 1
