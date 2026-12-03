@@ -1,6 +1,6 @@
 # Pegasus blocklist and independent research
 
-A frozen published/community starting dataset plus our own persistent research source. Daily GitHub Actions collect observations, perform bounded root-only measurements and publish validated evidence directly to main. External blocklists are **not** downloaded during daily runs.
+A frozen published/community starting dataset plus our own persistent research source. Daily GitHub Actions collect observations, perform bounded root-only measurements and publish validated evidence directly to main. The daily workflow also imports explicitly published domain indicators from configured primary sources.
 
 **Historical attribution is not current malicious ownership. DNS blocking cannot prevent all spyware infections. No current Pegasus detector has passed qualification yet: independent evidence collection is active, automatic admission of own findings is disabled.**
 
@@ -12,11 +12,13 @@ See [Free API setup, limits and diagnosis](docs/FREE-API.md). The normal measure
 
 ## Independent research
 
-Daily Actions produce this project's own evidence dataset. Community and published indicators remain a frozen starting set; daily runs do not download other blocklists. The regular subscriptions contain historical bootstrap indicators and any own findings admitted by qualified detectors. Their presence does not imply every historical host is currently malicious.
+Daily Actions produce this project's own evidence dataset. The regular subscriptions combine historical bootstrap indicators, explicitly published domains from configured primary sources, and own findings admitted by qualified detectors. Their presence does not imply every historical host is currently malicious.
 
 Candidate observations and supporting evidence remain in [research/registry.json](research/registry.json). Candidates receive bounded DNS/TLS/HTTP measurements and enter a blocklist only after the configured admission requirements are met. The removed optional candidate-list subscriptions are no longer published.
 
 A read-only collector and separate publisher validate evidence, tests, generated lists and resolver syntax, then push updates directly to `main`. The shared Free API integration and daily schedules continue as described above and in [architecture](docs/ARCHITECTURE.md).
+
+The daily Actions summary shows per-source status, additions, and pending research tasks. Partial runs are marked as failed after the available validated results are published. See [source coverage](docs/SOURCES.md#daily-primary-source-updates).
 
 <!-- LISTS:START -->
 
@@ -24,7 +26,7 @@ A read-only collector and separate publisher validate evidence, tests, generated
 
 ### Pegasus Combined
 
-Frozen published/community seed data and qualified independent findings; includes historical infrastructure
+Published indicators, historical seed data and qualified independent findings
 
 | Format | Intended use | Download / subscription |
 | --- | --- | --- |
@@ -80,7 +82,7 @@ Every admitted finding records the detector ID/version, supporting evidence and 
 
 The privileged publication job checks out trusted `main`, downloads only this run's JSON artifact, merges new observations without trusting artifact admission/status fields, evaluates rules offline and validates every admission. It then rebuilds lists, runs offline tests and resolver validation, and pushes directly to `main`. CI is explicitly dispatched after publication. The measurement job has no repository write token or secrets, and checkout does not persist credentials.
 
-The source import is frozen. Changes to the historical startset are explicit reviewed migrations, not an ongoing external-feed dependency. Existing `candidates/approved.txt` cannot bypass the evidence register for new own findings.
+New primary publications are reviewed before their indicator files or sections are added to the daily source configuration. Existing `candidates/approved.txt` cannot bypass the evidence register for new own findings.
 
 ## Development
 

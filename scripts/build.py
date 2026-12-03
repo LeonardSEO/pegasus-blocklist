@@ -21,6 +21,7 @@ APPROVED = ROOT / "candidates" / "approved.txt"
 ALLOWLIST = ROOT / "allowlist.txt"
 OUT = ROOT / "lists"
 
+from confirmed_sources import published_domains
 from research import DOMAIN_RE, read_json, validate_registry, publication_values
 
 
@@ -79,6 +80,8 @@ def load_domains() -> dict[str, str]:
             raise ValueError('Own additions require registry evidence and a qualified detector')
         discovered = set(publication_values(registry, 'domain', discovered=True))
         domains = {d: 'discovered' if d in discovered else 'pegasus' for d in known}
+        for name, family in published_domains(ROOT).items():
+            domains.setdefault(name, family)
     blocked = sorted(d for d in domains if d not in allow)
     skipped = sorted(d for d in domains if d in allow)
     if skipped:
@@ -111,7 +114,7 @@ def compress(domains: list[str]) -> list[str]:
 
 
 LISTS = {
-    "pegasus": ("Pegasus Combined", "Frozen published/community seed data and qualified independent findings; includes historical infrastructure"),
+    "pegasus": ("Pegasus Combined", "Published indicators, historical seed data and qualified independent findings"),
     "pegasus-discovered": ("Pegasus Independently Discovered", "Own findings supported by qualified versioned detectors; empty until qualification succeeds"),
 }
 CATEGORIES = {"pegasus", "discovered"}
@@ -177,7 +180,7 @@ def write_all(blocked: list[str], domains: dict[str, str], now: dt.datetime | No
                 f"Description: {desc}",
                 f"Homepage: {REPO}",
                 "License: CC BY-NC-SA 4.0",
-                "Sources: Frozen bootstrap and independent evidence register; see docs/SOURCES.md",
+                "Sources: Published sources and independent evidence register; see docs/SOURCES.md",
                 "Issues: " + REPO + "/issues",
                 "Expires: 1 day",
                 f"Last modified: {now:%d %b %Y %H:%M} UTC",

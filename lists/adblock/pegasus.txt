@@ -1,9 +1,9 @@
 [Adblock Plus]
 ! Title: Pegasus Combined
-! Description: Frozen published/community seed data and qualified independent findings; includes historical infrastructure
+! Description: Published indicators, historical seed data and qualified independent findings
 ! Homepage: https://github.com/LeonardSEO/pegasus-blocklist
 ! License: CC BY-NC-SA 4.0
-! Sources: Frozen bootstrap and independent evidence register; see docs/SOURCES.md
+! Sources: Published sources and independent evidence register; see docs/SOURCES.md
 ! Issues: https://github.com/LeonardSEO/pegasus-blocklist/issues
 ! Expires: 1 day
 ! Last modified: 03 Dec 2026 08:29 UTC
