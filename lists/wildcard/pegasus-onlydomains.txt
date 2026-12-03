@@ -5,8 +5,8 @@
 # Sources: Frozen bootstrap and independent evidence register; see docs/SOURCES.md
 # Issues: https://github.com/LeonardSEO/pegasus-blocklist/issues
 # Expires: 1 day
-# Last modified: 02 Dec 2026 03:48 UTC
-# Version: 2026.1202.034843
+# Last modified: 03 Dec 2026 08:29 UTC
+# Version: 2026.1203.082935
 # Syntax: Compressed root domains; importer must match subdomains
 # Number of entries: 5000
 # Number of domains: 5000

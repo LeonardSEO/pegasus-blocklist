@@ -1,5 +1,5 @@
 {
-  "candidate_count": 544,
+  "candidate_count": 572,
   "completed_queries": [
     "news:https://securitylab.amnesty.org/feed/",
     "news:https://citizenlab.ca/feed/",
@@ -18,8 +18,8 @@
     "dns:domain:8el.eternalspark.xyz",
     "dns:domain:888winsh.com",
     "dns:domain:1win-1.cl",
-    "measure:domain:71902.com",
-    "dns:domain:71902.com",
+    "measure:domain:6nchain.cn",
+    "dns:domain:6nchain.cn",
     "dns:domain:0.hiu33.workers.dev",
     "measure:domain:0.hiu33.workers.dev",
     "dns:domain:0088betb.com",
@@ -41,7 +41,6 @@
     "dns:domain:11-js-yx.mjuygb67.workers.dev",
     "measure:domain:11-js-yx.mjuygb67.workers.dev",
     "dns:domain:11tbet12r.top",
-    "measure:domain:11tbet12r.top",
     "dns:domain:1200winfc.com",
     "measure:domain:1200winfc.com",
     "dns:domain:123-dzo.123dzocasinobet.com",
@@ -162,9 +161,10 @@
     "measure:domain:69k5057q0r.519897793.xyz",
     "dns:domain:6guacm32mz.519897793.xyz",
     "measure:domain:6guacm32mz.519897793.xyz",
-    "dns:domain:6nchain.cn",
     "dns:domain:70dollar-30voucer.brotherseventcenter.com",
     "measure:domain:70dollar-30voucer.brotherseventcenter.com",
+    "dns:domain:71902.com",
+    "measure:domain:71902.com",
     "dns:domain:748392.vu",
     "measure:domain:748392.vu",
     "dns:domain:771287.com",
@@ -176,7 +176,6 @@
     "dns:domain:777ya.vu",
     "measure:domain:777ya.vu",
     "dns:domain:7799betvip.com",
-    "measure:domain:7799betvip.com",
     "dns:domain:77win9loginvip.com",
     "measure:domain:77win9loginvip.com",
     "dns:domain:7a7777.net",
@@ -191,55 +190,57 @@
     "measure:domain:89y.com.br",
     "dns:domain:www.unlockcredit.net",
     "measure:domain:www.unlockcredit.net",
-    "urlscan:domain:allfadiha.co",
-    "dns:domain:allfadiha.co",
-    "urlscan:domain:alljazeera.co",
-    "dns:domain:alljazeera.co",
-    "dns:domain:allladiesloveme.com",
-    "urlscan:domain:alloggiocenthia.com",
-    "dns:domain:alloggiocenthia.com",
-    "urlscan:domain:allthecolorsyoulike.com",
-    "dns:domain:allthecolorsyoulike.com",
-    "urlscan:domain:allthegamesyouneed.com",
-    "dns:domain:allthegamesyouneed.com",
-    "urlscan:domain:allthemakeupyouneed.com",
-    "dns:domain:allthemakeupyouneed.com",
-    "urlscan:domain:allthesongsyoulike.com",
-    "dns:domain:allthesongsyoulike.com",
-    "urlscan:domain:alluneed4home.net",
-    "dns:domain:alluneed4home.net",
-    "urlscan:domain:almasryelyuom.com",
-    "dns:domain:almasryelyuom.com",
-    "urlscan:domain:almentaricollections.net",
-    "dns:domain:almentaricollections.net",
-    "urlscan:domain:alphabetrepeal.org",
-    "dns:domain:alphabetrepeal.org",
-    "urlscan:domain:alpharythme.com",
-    "dns:domain:alpharythme.com",
-    "urlscan:domain:alpineai.uk",
-    "dns:domain:alpineai.uk",
-    "urlscan:domain:alraeeenews.com",
-    "dns:domain:alraeeenews.com",
-    "urlscan:domain:alraeesnews.net",
-    "dns:domain:alraeesnews.net",
-    "urlscan:domain:alrainew.com",
-    "dns:domain:alrainew.com",
-    "measure:domain:alrainew.com",
-    "urlscan:domain:althoughslot.net",
-    "dns:domain:althoughslot.net",
-    "urlscan:domain:altsantiri.news",
-    "dns:domain:altsantiri.news",
-    "urlscan:domain:aluminummollusk.com",
-    "dns:domain:aluminummollusk.com",
-    "urlscan:domain:alumnipolar.com",
-    "dns:domain:alumnipolar.com",
-    "urlscan:domain:alyshacoffee.com",
-    "dns:domain:alyshacoffee.com",
-    "urlscan:domain:amazing.lab",
-    "dns:domain:amazing.lab",
-    "urlscan:domain:amazingpotluck.net",
-    "dns:domain:amazingpotluck.net",
-    "measure:domain:viewstracker.com"
+    "urlscan:domain:amicoaiuto.com",
+    "dns:domain:amicoaiuto.com",
+    "urlscan:domain:amideasiest.net",
+    "dns:domain:amideasiest.net",
+    "urlscan:domain:amorematerno.net",
+    "dns:domain:amorematerno.net",
+    "urlscan:domain:amperagechasing.net",
+    "dns:domain:amperagechasing.net",
+    "urlscan:domain:amplifiedsound.net",
+    "dns:domain:amplifiedsound.net",
+    "measure:domain:amplifiedsound.net",
+    "urlscan:domain:amplypsychic.net",
+    "dns:domain:amplypsychic.net",
+    "urlscan:domain:amusablefloss.org",
+    "dns:domain:amusablefloss.org",
+    "urlscan:domain:ancienthistory.xyz",
+    "dns:domain:ancienthistory.xyz",
+    "measure:domain:ancienthistory.xyz",
+    "urlscan:domain:ancientmystified.link",
+    "dns:domain:ancientmystified.link",
+    "urlscan:domain:and.retardrattle.website",
+    "dns:domain:and.retardrattle.website",
+    "urlscan:domain:android-apps.tech",
+    "dns:domain:android-apps.tech",
+    "urlscan:domain:android-core.org",
+    "dns:domain:android-core.org",
+    "urlscan:domain:android-updates.net",
+    "dns:domain:android-updates.net",
+    "urlscan:domain:androidcheckupdate.com",
+    "dns:domain:androidcheckupdate.com",
+    "urlscan:domain:androidsensorfirmware.net",
+    "dns:domain:androidsensorfirmware.net",
+    "urlscan:domain:aneurismcharbroil.com",
+    "dns:domain:aneurismcharbroil.com",
+    "urlscan:domain:angelfishseltzer.net",
+    "dns:domain:angelfishseltzer.net",
+    "urlscan:domain:angelicabags.net",
+    "dns:domain:angelicabags.net",
+    "urlscan:domain:anglerregroup.net",
+    "dns:domain:anglerregroup.net",
+    "urlscan:domain:anglesyen.org",
+    "dns:domain:anglesyen.org",
+    "measure:domain:anglesyen.org",
+    "urlscan:domain:angryheaps.link",
+    "dns:domain:angryheaps.link",
+    "urlscan:domain:animalcrushable.net",
+    "dns:domain:animalcrushable.net",
+    "urlscan:domain:annuitygrove.net",
+    "dns:domain:annuitygrove.net",
+    "urlscan:domain:annuityguts.net",
+    "dns:domain:annuityguts.net"
   ],
   "errors": [
     {
@@ -304,7 +305,191 @@
     },
     {
       "error": "ValueError",
-      "query": "measure:domain:6nchain.cn"
+      "query": "measure:domain:11tbet12r.top"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:7799betvip.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:amicoaiuto.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:amicoaiuto.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:amideasiest.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:amideasiest.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:amorematerno.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:amorematerno.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:amperagechasing.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:amperagechasing.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:amplifiedsound.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:amplypsychic.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:amplypsychic.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:amusablefloss.org"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:amusablefloss.org"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:ancienthistory.xyz"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:ancientmystified.link"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:ancientmystified.link"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:and.retardrattle.website"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:and.retardrattle.website"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:android-apps.tech"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:android-apps.tech"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:android-core.org"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:android-core.org"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:android-updates.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:android-updates.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:androidcheckupdate.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:androidcheckupdate.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:androidsensorfirmware.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:androidsensorfirmware.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:aneurismcharbroil.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:aneurismcharbroil.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:angelfishseltzer.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:angelfishseltzer.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:angelicabags.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:angelicabags.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:anglerregroup.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:anglerregroup.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:anglesyen.org"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:angryheaps.link"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:angryheaps.link"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:animalcrushable.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:animalcrushable.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:annuitygrove.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:annuitygrove.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:annuityguts.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:annuityguts.net"
     },
     {
       "error": "OSError",
@@ -5541,10 +5726,10 @@
     "max_seed_domains": 24,
     "probe_path": "/"
   },
-  "observed_at": "2026-12-02T03:39:11.125543+00:00",
-  "pending_tasks": 1323,
+  "observed_at": "2026-12-03T08:19:42.318935+00:00",
+  "pending_tasks": 1369,
   "providers": {
-    "at": "2026-12-02T00:31:40.593873+00:00",
+    "at": "2026-12-03T05:43:48.488262+00:00",
     "blocked": {},
     "calls": {
       "censys": 2,
@@ -5736,9 +5921,9 @@
       },
       {
         "action": "search",
-        "error": "TimeoutError",
+        "error": null,
         "provider": "urlscan",
-        "status": 0
+        "status": 200
       },
       {
         "action": "search",
@@ -5873,7 +6058,7 @@
         "status": 404
       }
     ],
-    "generated_at": "2026-12-02T00:25:29.984198+00:00",
+    "generated_at": "2026-12-03T05:37:57.993922+00:00",
     "remaining_daily_allowance": {
       "retrieve": 10000,
       "search": 950
