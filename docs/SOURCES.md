@@ -1,6 +1,6 @@
 # Frozen bootstrap and own source
 
-Imported once on 3 November 2026. The authoritative manifest is `sources/bootstrap.json`: pinned Git commits/URLs, original byte SHA-256, source dates, normalized membership and rejected records. Scheduled research never re-downloads these lists.
+Imported once on 3 November 2026. The authoritative manifest is `sources/bootstrap.json`: pinned Git commits/URLs, original byte SHA-256, source dates, normalized membership and rejected records. The bootstrap itself is immutable.
 
 Bootstrap inputs:
 
@@ -19,4 +19,10 @@ Dataset facts retain source attribution and applicable third-party rights. The p
 
 ## Independent-source migration (3 November 2026)
 
-`sources/bootstrap.json` pins the initial source membership and hashes. Daily collection never downloads external blocklists. The register is now the publication source; old source/approved files remain historical records. Candidate evidence remains in the research register. Publication of own findings uses qualified detectors under the rules in `docs/ARCHITECTURE.md`. Historical manual-review instructions above describe the original bootstrap.
+`sources/bootstrap.json` pins the initial source membership and hashes. The separate daily source check uses the configured primary publications. The register is now the publication source; old source/approved files remain historical records. Candidate evidence remains in the research register. Publication of own findings uses qualified detectors under the rules in `docs/ARCHITECTURE.md`. Historical manual-review instructions above describe the original bootstrap.
+
+## Daily primary-source updates
+
+[`research/confirmed-sources.json`](../research/confirmed-sources.json) defines the exact publisher URLs and indicator sections read by the daily workflow. It imports explicit domain indicators into the combined lists and records each source ID and response hash in `sources/confirmed.json`. Pegasus imports the configured Amnesty Tech domain files.
+
+A failed fetch or unrecognized indicator layout keeps the previous snapshot for that source. Adding coverage for a new publication requires adding a reviewed source configuration. Research prose and community feeds are outside this importer.

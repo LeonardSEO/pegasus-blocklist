@@ -1,0 +1,14 @@
+{
+  "amnesty-pegasus": {
+    "url": "https://raw.githubusercontent.com/AmnestyTech/investigations/master/2021-07-18_nso/domains.txt",
+    "format": "domains",
+    "family": "pegasus",
+    "minimum": 1000
+  },
+  "amnesty-morocco": {
+    "url": "https://raw.githubusercontent.com/AmnestyTech/investigations/master/2019-10-10_nso_morocco/domains.txt",
+    "format": "domains",
+    "family": "pegasus",
+    "minimum": 5
+  }
+}
