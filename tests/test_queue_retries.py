@@ -3,6 +3,7 @@ import copy
 import datetime as dt
 import json
 import pathlib
+import subprocess
 import sys
 import time
 import unittest
@@ -76,6 +77,55 @@ class QueueRetryTests(unittest.TestCase):
         merged = research.merge_measurements(previous, self.registry)
         self.assertEqual(merged['indicators'][KEY]['task_retries'], {})
         self.assertEqual(merged['queue'], [])
+
+    def test_crt_sh_outage_defers_certificates_without_spending_task_retries(self):
+        second = research.ensure_indicator(self.registry, 'second.example.org', 'bootstrap')
+        refresh.enqueue(self.registry, second, ['ct'])
+        refresh.enqueue(self.registry, KEY, ['measure'])
+        research.record_task_failure(self.registry['indicators'][KEY], 'ct', 'OSError', AT)
+        now = (research.timestamp(AT) + dt.timedelta(days=1)).isoformat()
+        with patch.object(refresh, 'FEEDS', []), patch.object(refresh, 'select_seeds', return_value=[]), \
+             patch.object(refresh.subprocess, 'run', side_effect=subprocess.CalledProcessError(
+                 75, 'transport', stderr=b'HTTP 503\n')) as worker, \
+             patch.object(refresh, 'probe', return_value=([], [])):
+            report = refresh.run(self.registry, time.monotonic() + 10, now, set())
+        self.assertEqual(report['queue_state'].get('ct_provider_deferred'), 2)
+        self.assertEqual(report['errors'], [{'query': 'ct:crt.sh', 'error': 'HTTP 503'}])
+        self.assertIn('measure:' + KEY, report['completed_queries'])
+        self.assertEqual(self.registry['indicators'][KEY]['task_retries']['ct']['count'], 1)
+        self.assertNotIn('task_retries', self.registry['indicators'][second])
+        worker.assert_called_once()
+
+    def test_next_run_checks_another_domain_after_crt_sh_defers_the_first(self):
+        second = research.ensure_indicator(self.registry, 'second.example.org', 'bootstrap')
+        self.registry['indicators'][second]['status'] = 'historical'
+        refresh.enqueue(self.registry, second, ['ct'])
+        refresh.enqueue(self.registry, KEY, ['measure', 'urlscan'])
+        responses = [subprocess.CalledProcessError(75, 'transport', stderr=b'Timed out\n'),
+                     subprocess.CompletedProcess('transport', 0, stdout=b'[]'),
+                     subprocess.CalledProcessError(75, 'transport', stderr=b'Timed out\n')]
+        with patch.object(refresh, 'FEEDS', []), patch.object(refresh, 'select_seeds', return_value=[]), \
+             patch.object(refresh.subprocess, 'run', side_effect=responses), \
+             patch.object(refresh, 'probe', return_value=([], [])):
+            refresh.run(self.registry, time.monotonic() + 10, AT, set())
+            tomorrow = (research.timestamp(AT) + dt.timedelta(days=1)).isoformat()
+            report = refresh.run(self.registry, time.monotonic() + 10, tomorrow, set())
+        self.assertIn('ct:' + second, report['completed_queries'])
+        self.assertEqual(self.registry['queue'], [{'target': KEY, 'tasks': ['ct', 'urlscan']}])
+
+    def test_measurement_without_dns_address_clears_legacy_retry(self):
+        self.registry['queue'] = []
+        refresh.enqueue(self.registry, KEY, ['measure'])
+        research.record_task_failure(self.registry['indicators'][KEY], 'measure', 'ValueError', AT)
+        now = (research.timestamp(AT) + dt.timedelta(days=1)).isoformat()
+        negative = [{'target': 'https://' + HOST + '/', 'error': 'NoDnsAddress'}]
+        with patch.object(refresh, 'FEEDS', []), patch.object(refresh, 'select_seeds', return_value=[]), \
+             patch.object(refresh, 'probe', return_value=([], negative)):
+            report = refresh.run(self.registry, time.monotonic() + 10, now, set())
+        self.assertEqual(report['completed_queries'], ['measure:' + KEY])
+        self.assertEqual(report['pending_tasks'], 0)
+        self.assertNotIn('measure', self.registry['indicators'][KEY]['task_retries'])
+        self.assertIn(negative[0], [row['data'] for row in self.registry['observations'].values()])
 
     def test_provider_failure_counts_once_even_if_the_snapshot_is_reused(self):
         self.registry['queue'] = []

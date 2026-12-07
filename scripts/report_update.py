@@ -27,6 +27,9 @@ def render_report(report):
             f"{queue['cooldown']} waiting for retry, {queue['budget_deferred']} deferred by time budget, "
             f"{queue['next_run']} newly queued for the next run, {queue['stopped']} stopped after repeated failures"
         )
+        if deferred := queue.get('ct_provider_deferred'):
+            reason = next(row['error'] for row in report['errors'] if row['query'] == 'ct:crt.sh')
+            lines.append(f'- Certificate Transparency: {deferred} lookups deferred because crt.sh was unavailable ({reason})')
     lines += [
         '',
         '| Primary source | Status | Domains in source snapshot |',

@@ -20,6 +20,14 @@ class ProbeTests(unittest.TestCase):
         with patch.object(probe.subprocess, 'run', return_value=Mock(stdout=json.dumps(['1.1.1.1', '10.0.0.1']))):
             with self.assertRaises(ValueError): probe.resolve_public('example.org', 443, time.monotonic()+10)
 
+    def test_no_dns_address_is_reported_without_opening_a_connection(self):
+        with patch.object(probe.subprocess, 'run', return_value=Mock(stdout='[]')), \
+             patch.object(probe, 'dial') as dial:
+            records, errors = probe._probe('no-address.example.org', time.monotonic() + 10)
+        self.assertEqual(records, [])
+        self.assertEqual([row['error'] for row in errors], ['NoDnsAddress', 'NoDnsAddress'])
+        dial.assert_not_called()
+
     def test_connection_is_pinned_and_does_not_re_resolve_host(self):
         response = Mock(status=200)
         response.getheader.side_effect = lambda name, default=None: default
