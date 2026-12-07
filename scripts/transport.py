@@ -9,6 +9,11 @@ from probe import resolve_public, dial, timeout
 
 PROVIDERS = {'crt.sh', 'urlscan.io', 'cloudflare-dns.com', 'securitylab.amnesty.org', 'citizenlab.ca', 'raw.githubusercontent.com', 'blog.confiant.com'}
 MAX_BYTES = 4 * 1024 * 1024
+TEMPORARY_PROVIDER_EXIT = 75
+
+
+class ProviderUnavailable(OSError):
+    """The public provider could not answer this request temporarily."""
 
 
 def fetch(url, deadline, accept='', *, redirects=True):
@@ -33,6 +38,8 @@ def fetch(url, deadline, accept='', *, redirects=True):
                     raise ValueError('Provider redirect limit')
                 url = urllib.parse.urljoin(url, response.getheader('Location'))
                 continue
+            if response.status == 429 or 500 <= response.status <= 599:
+                raise ProviderUnavailable(f'HTTP {response.status}')
             if response.status != 200:
                 raise OSError(f'Provider status {response.status}')
             body = response.read(MAX_BYTES+1)
@@ -46,5 +53,9 @@ def fetch(url, deadline, accept='', *, redirects=True):
 
 
 if __name__ == '__main__':
-    sys.stdout.buffer.write(fetch(sys.argv[1], time.monotonic() + float(sys.argv[2]), sys.argv[3],
-                                  redirects='no-redirects' not in sys.argv[4:]))
+    try:
+        sys.stdout.buffer.write(fetch(sys.argv[1], time.monotonic() + float(sys.argv[2]), sys.argv[3],
+                                      redirects='no-redirects' not in sys.argv[4:]))
+    except (ProviderUnavailable, TimeoutError) as error:
+        print(str(error) if isinstance(error, ProviderUnavailable) else 'Timed out', file=sys.stderr)
+        sys.exit(TEMPORARY_PROVIDER_EXIT)

@@ -19,6 +19,10 @@ MAX_BODY = 65536
 REDIRECTS = {301, 302, 303, 307, 308}
 
 
+class NoDnsAddress(OSError):
+    """The resolver returned no address for this host."""
+
+
 def public_ip(value):
     address = ipaddress.ip_address(value)
     if isinstance(address, ipaddress.IPv6Address) and address.ipv4_mapped:
@@ -35,11 +39,26 @@ def timeout(deadline):
 
 def resolve_public(host, port, deadline):
     # A subprocess bounds libc DNS resolution too, unlike socket timeout alone.
-    program = 'import socket,json,sys; print(json.dumps(sorted({r[4][0] for r in socket.getaddrinfo(sys.argv[1],int(sys.argv[2]),type=socket.SOCK_STREAM)})))'
+    program = '''
+import json
+import socket
+import sys
+
+try:
+    records = socket.getaddrinfo(sys.argv[1], int(sys.argv[2]), type=socket.SOCK_STREAM)
+except socket.gaierror as error:
+    no_address = {socket.EAI_NONAME, getattr(socket, 'EAI_NODATA', socket.EAI_NONAME)}
+    if error.errno not in no_address:
+        raise
+    records = []
+print(json.dumps(sorted({row[4][0] for row in records})))
+'''
     result = subprocess.run([sys.executable, '-c', program, host, str(port)], capture_output=True,
                             text=True, check=True, timeout=timeout(deadline))
     addresses = json.loads(result.stdout)
-    if not addresses or any(not public_ip(ip) for ip in addresses):
+    if not addresses:
+        raise NoDnsAddress('No DNS address returned')
+    if any(not public_ip(ip) for ip in addresses):
         raise ValueError('Blocked non-public or mixed public/private DNS resolution')
     return addresses
 

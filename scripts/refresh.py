@@ -17,8 +17,9 @@ import xml.etree.ElementTree as ET
 from research import (ROOT, DOMAIN_RE, read_json, write_json, utcnow, ensure_indicator,
                       observe, relate, validate_registry, indicator, timestamp, asset_supported,
                       MAX_TASK_FAILURES, retry_ready, record_task_failure)
-from probe import probe
+from probe import NoDnsAddress, probe
 from providers import cached_urlscan, search_url, SNAPSHOT_BASE, validate_snapshots
+from transport import ProviderUnavailable, TEMPORARY_PROVIDER_EXIT
 
 POLICY = read_json(ROOT / 'research/project.json', {})
 FEEDS = POLICY.get('feeds', [])
@@ -46,6 +47,8 @@ def fetch(url, deadline, *, accept=None):
     except subprocess.TimeoutExpired as error:
         raise TimeoutError('Public-provider absolute deadline reached') from error
     except subprocess.CalledProcessError as error:
+        if error.returncode == TEMPORARY_PROVIDER_EXIT:
+            raise ProviderUnavailable(error.stderr.decode().strip()) from error
         raise OSError('Public-provider request failed') from error
     return result.stdout
 
@@ -218,7 +221,7 @@ def task(registry, key, kind, deadline, at, allowed):
                     relate(registry, actual, result['ip'], 'connected-ip', oid)
         for error in errors:
             observe(registry, key, 'measurement-error', error, 'direct-root-probe', None, at)
-        if errors:
+        if any(error['error'] != NoDnsAddress.__name__ for error in errors):
             raise ValueError('Some root probes failed; evidence and previous indicators retained')
 
 
@@ -236,8 +239,9 @@ def import_previous_failures(registry, report):
             record_task_failure(item, kind, row['error'], report['observed_at'])
 
 
-def queue_state(registry, at, budget_remaining):
-    counts = {'urlscan_waiting': 0, 'cooldown': 0, 'budget_deferred': 0, 'next_run': 0,
+def queue_state(registry, at, budget_remaining, ct_unavailable):
+    counts = {'urlscan_waiting': 0, 'cooldown': 0, 'ct_provider_deferred': 0,
+              'budget_deferred': 0, 'next_run': 0,
               'stopped': sum(retry['count'] == MAX_TASK_FAILURES for item in registry['indicators'].values()
                              for retry in item.get('task_retries', {}).values())}
     for row in registry['queue']:
@@ -245,6 +249,8 @@ def queue_state(registry, at, budget_remaining):
         for kind in row['tasks']:
             if not retry_ready(item, kind, at):
                 counts['cooldown'] += 1
+            elif kind == 'ct' and ct_unavailable:
+                counts['ct_provider_deferred'] += 1
             elif kind == 'urlscan' and not cached_urlscan(
                     PROVIDER_SNAPSHOT, search_url('page.domain:' + item['value']), at):
                 counts['urlscan_waiting'] += 1
@@ -272,7 +278,15 @@ def run(registry, deadline, at, allowed, rules=()):
     seeds = [r['value'] for r in registry['indicators'].values() if r['type'] == 'domain' and r['status'] in ('historical', 'accepted') and r['value'] not in allowed]
     for host in select_seeds(seeds, timestamp(at).date()):
         enqueue(registry, indicator(host)[0], ['ct', 'urlscan', 'dns', 'measure'])
-    registry['queue'].sort(key=lambda row: (registry['indicators'][row['target']]['status'] != 'candidate', min((registry['indicators'][row['target']].get('last_attempts', {}).get(t, '') for t in row['tasks']), default='')))
+
+    def queue_priority(row):
+        item = registry['indicators'][row['target']]
+        attempts = item.get('last_attempts', {})
+        # Rotate the first lookup through the CT queue when crt.sh repeatedly defers work.
+        tasks = ['ct'] if 'ct' in row['tasks'] else row['tasks']
+        return item['status'] != 'candidate', min((attempts.get(kind, '') for kind in tasks), default='')
+
+    registry['queue'].sort(key=queue_priority)
     report = {'observed_at': at, 'status': 'completed', 'completed_queries': [], 'errors': [], 'publications': [],
               'limits': {'max_seed_domains': SEED_LIMIT, 'api_pages': 1, 'probe_path': '/', 'max_body_bytes': 65536}}
     report['providers'] = {'generated_at':PROVIDER_SNAPSHOT.get('generated_at'), 'disabled':PROVIDER_SNAPSHOT.get('disabled',[]), **PROVIDER_SNAPSHOT.get('provider_report',{})}
@@ -304,6 +318,7 @@ def run(registry, deadline, at, allowed, rules=()):
     # Work present at run start is bounded; newly found candidates wait until next run.
     scheduled = [(row, tuple(row['tasks'])) for row in registry['queue']]
     budget_remaining = {(row['target'], kind) for row, kinds in scheduled for kind in kinds}
+    ct_unavailable = False
     for row, kinds in scheduled:
         if time.monotonic() >= deadline:
             break
@@ -311,7 +326,7 @@ def run(registry, deadline, at, allowed, rules=()):
         for kind in kinds:
             if time.monotonic() >= deadline:
                 break
-            if not retry_ready(item, kind, at):
+            if (kind == 'ct' and ct_unavailable) or not retry_ready(item, kind, at):
                 continue
             label = kind + ':' + row['target']
             try:
@@ -319,6 +334,11 @@ def run(registry, deadline, at, allowed, rules=()):
             except (NETWORK_ERRORS + (ValueError, ET.ParseError)) as error:
                 if time.monotonic() >= deadline:
                     break  # An interruption at the global deadline does not spend a retry.
+                if kind == 'ct' and isinstance(error, (ProviderUnavailable, TimeoutError)):
+                    ct_unavailable = True
+                    item.setdefault('last_attempts', {})[kind] = at
+                    report['errors'].append({'query': 'ct:crt.sh', 'error': str(error) or 'Timed out'})
+                    continue
                 reason, failed_at = type(error).__name__, at
                 if isinstance(error, UrlscanCachePending):
                     url = search_url('page.domain:' + item['value'])
@@ -340,7 +360,8 @@ def run(registry, deadline, at, allowed, rules=()):
                 row['tasks'].remove(kind)
         if not row['tasks']:
             registry['queue'].remove(row)
-    report['queue_state'] = queue_state(registry, at, budget_remaining if time.monotonic() >= deadline else set())
+    report['queue_state'] = queue_state(registry, at,
+                                      budget_remaining if time.monotonic() >= deadline else set(), ct_unavailable)
     report['pending_tasks'] = sum(len(row['tasks']) for row in registry['queue'])
     if report['errors'] or report['pending_tasks']:
         report['status'] = 'partial'
