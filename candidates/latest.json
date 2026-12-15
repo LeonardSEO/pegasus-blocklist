@@ -1,9 +1,12 @@
 {
-  "candidate_count": 658,
+  "candidate_count": 675,
   "completed_queries": [
     "news:https://securitylab.amnesty.org/feed/",
     "news:https://citizenlab.ca/feed/",
+    "dns:domain:hiu33.workers.dev",
+    "measure:domain:hiu33.workers.dev",
     "dns:domain:6947y.top",
+    "dns:domain:67017.club",
     "dns:domain:0.hiu33.workers.dev",
     "measure:domain:0.hiu33.workers.dev",
     "dns:domain:0088betb.com",
@@ -50,12 +53,15 @@
     "measure:domain:1naya.cn",
     "dns:domain:1router.com",
     "measure:domain:1router.com",
+    "dns:domain:1win-1.cl",
     "dns:domain:1win-eeh.top",
     "measure:domain:1win-eeh.top",
+    "dns:domain:1xy.eternalspark.xyz",
     "dns:domain:2-yd-yx.mjuygb67.workers.dev",
     "measure:domain:2-yd-yx.mjuygb67.workers.dev",
     "dns:domain:20230814.inkyiyo.workers.dev",
     "measure:domain:20230814.inkyiyo.workers.dev",
+    "dns:domain:2025eaca.com",
     "dns:domain:20bgd11.com",
     "measure:domain:20bgd11.com",
     "dns:domain:2144z.tv",
@@ -78,10 +84,12 @@
     "measure:domain:2647montereyblvd.com",
     "dns:domain:2663.casino",
     "measure:domain:2663.casino",
+    "dns:domain:2d3.xyz",
     "dns:domain:2treehousellc-com.sitessmith.com",
     "measure:domain:2treehousellc-com.sitessmith.com",
     "dns:domain:33033688.com",
     "measure:domain:33033688.com",
+    "dns:domain:33jl.app",
     "dns:domain:33rr.22bb.app",
     "measure:domain:33rr.22bb.app",
     "dns:domain:355betws.com",
@@ -94,12 +102,15 @@
     "measure:domain:3fun.club",
     "dns:domain:4000135800.com",
     "measure:domain:4000135800.com",
+    "dns:domain:443809.cc",
     "dns:domain:44rrapk.com",
     "measure:domain:44rrapk.com",
     "dns:domain:4bdt99.cam",
     "measure:domain:4bdt99.cam",
     "dns:domain:4m7x9b.com",
     "measure:domain:4m7x9b.com",
+    "dns:domain:4sk.eternalspark.xyz",
+    "dns:domain:4tb.eternalspark.xyz",
     "dns:domain:5-cn-yx.mjuygb67.workers.dev",
     "measure:domain:5-cn-yx.mjuygb67.workers.dev",
     "dns:domain:5-lr-yx.mjuygb67.workers.dev",
@@ -136,7 +147,6 @@
     "measure:domain:64phmajesty.xyz",
     "dns:domain:656737.com",
     "measure:domain:656737.com",
-    "dns:domain:67017.club",
     "dns:domain:67h225.com",
     "measure:domain:67h225.com",
     "dns:domain:69k5057q0r.519897793.xyz",
@@ -145,6 +155,7 @@
     "measure:domain:6guacm32mz.519897793.xyz",
     "dns:domain:6nchain.cn",
     "measure:domain:6nchain.cn",
+    "dns:domain:6nu.eternalspark.xyz",
     "dns:domain:70dollar-30voucer.brotherseventcenter.com",
     "measure:domain:70dollar-30voucer.brotherseventcenter.com",
     "dns:domain:71902.com",
@@ -159,108 +170,75 @@
     "measure:domain:777hokigacor.xyz",
     "dns:domain:777ya.vu",
     "measure:domain:777ya.vu",
+    "dns:domain:7799betvip.com",
     "dns:domain:77win9loginvip.com",
     "measure:domain:77win9loginvip.com",
+    "dns:domain:783330.email",
     "dns:domain:7a7777.net",
     "measure:domain:7a7777.net",
     "dns:domain:7k5f98qx6c.top",
     "measure:domain:7k5f98qx6c.top",
     "dns:domain:7q777.casino",
     "measure:domain:7q777.casino",
+    "dns:domain:888winsh.com",
     "dns:domain:88ef3.cam",
     "measure:domain:88ef3.cam",
+    "dns:domain:89phpcom.com",
     "dns:domain:89y.com.br",
     "measure:domain:89y.com.br",
-    "dns:domain:www.unlockcredit.net",
-    "measure:domain:www.unlockcredit.net",
-    "dns:domain:1win-1.cl",
-    "dns:domain:1xy.eternalspark.xyz",
-    "dns:domain:2025eaca.com",
-    "dns:domain:2d3.xyz",
-    "dns:domain:33jl.app",
-    "dns:domain:443809.cc",
-    "dns:domain:4sk.eternalspark.xyz",
-    "dns:domain:4tb.eternalspark.xyz",
-    "dns:domain:6nu.eternalspark.xyz",
-    "dns:domain:7799betvip.com",
-    "dns:domain:783330.email",
-    "dns:domain:888winsh.com",
-    "dns:domain:89phpcom.com",
     "dns:domain:8be.eternalspark.xyz",
     "dns:domain:8el.eternalspark.xyz",
     "dns:domain:cpu20fk3p.dashboardprompt.com",
     "dns:domain:traff-https.hugedomains.com",
-    "urlscan:domain:blindlydivision.com",
-    "dns:domain:blindlydivision.com",
-    "measure:domain:blindlydivision.com",
-    "urlscan:domain:blinkedmoaner.com",
-    "dns:domain:blinkedmoaner.com",
-    "measure:domain:blinkedmoaner.com",
-    "urlscan:domain:blinkingcart.com",
-    "dns:domain:blinkingcart.com",
-    "measure:domain:blinkingcart.com",
-    "urlscan:domain:blinkingeyes.net",
-    "dns:domain:blinkingeyes.net",
-    "measure:domain:blinkingeyes.net",
-    "urlscan:domain:blipric.info",
-    "dns:domain:blipric.info",
-    "measure:domain:blipric.info",
-    "urlscan:domain:bloatingunsteady.com",
-    "dns:domain:bloatingunsteady.com",
-    "measure:domain:bloatingunsteady.com",
-    "urlscan:domain:blockedsituation.net",
-    "dns:domain:blockedsituation.net",
-    "measure:domain:blockedsituation.net",
-    "urlscan:domain:blogonion.com",
-    "dns:domain:blogonion.com",
-    "measure:domain:blogonion.com",
-    "urlscan:domain:blogreseller.net",
-    "dns:domain:blogreseller.net",
-    "measure:domain:blogreseller.net",
-    "urlscan:domain:bloomersmarbles.com",
-    "dns:domain:bloomersmarbles.com",
-    "measure:domain:bloomersmarbles.com",
-    "urlscan:domain:blu142-live.com",
-    "dns:domain:blu142-live.com",
-    "measure:domain:blu142-live.com",
-    "urlscan:domain:blu160-live.com",
-    "dns:domain:blu160-live.com",
-    "measure:domain:blu160-live.com",
-    "urlscan:domain:blu162-live.com",
-    "dns:domain:blu162-live.com",
-    "measure:domain:blu162-live.com",
-    "urlscan:domain:blu165-live.com",
-    "dns:domain:blu165-live.com",
-    "measure:domain:blu165-live.com",
-    "urlscan:domain:blu167-live.com",
-    "dns:domain:blu167-live.com",
-    "measure:domain:blu167-live.com",
-    "urlscan:domain:blu175-live.com",
-    "dns:domain:blu175-live.com",
-    "measure:domain:blu175-live.com",
-    "urlscan:domain:blu176-live.com",
-    "dns:domain:blu176-live.com",
-    "measure:domain:blu176-live.com",
-    "urlscan:domain:blu178-live.com",
-    "dns:domain:blu178-live.com",
-    "measure:domain:blu178-live.com",
-    "urlscan:domain:blu179-live.com",
-    "dns:domain:blu179-live.com",
-    "measure:domain:blu179-live.com",
-    "urlscan:domain:blu187-live.com",
-    "dns:domain:blu187-live.com",
-    "measure:domain:blu187-live.com",
-    "urlscan:domain:blue.911hig11carcay959454.com",
-    "dns:domain:blue.911hig11carcay959454.com",
-    "measure:domain:blue.911hig11carcay959454.com",
-    "urlscan:domain:bluecheckered.com",
-    "dns:domain:bluecheckered.com",
-    "measure:domain:bluecheckered.com",
-    "urlscan:domain:bluerush.net",
-    "dns:domain:bluerush.net",
-    "urlscan:domain:bluewaterwaves.net",
-    "dns:domain:bluewaterwaves.net",
-    "measure:domain:bluewaterwaves.net"
+    "dns:domain:www.unlockcredit.net",
+    "measure:domain:www.unlockcredit.net",
+    "dns:domain:bowlingdown.com",
+    "measure:domain:bowlingdown.com",
+    "dns:domain:bowlingshoein.com",
+    "measure:domain:bowlingshoein.com",
+    "dns:domain:boxes-mix.net",
+    "measure:domain:boxes-mix.net",
+    "dns:domain:boxmaster.org",
+    "measure:domain:boxmaster.org",
+    "dns:domain:boxpearl.eu",
+    "measure:domain:boxpearl.eu",
+    "dns:domain:boysrbabies.co",
+    "measure:domain:boysrbabies.co",
+    "dns:domain:br-hashtags.com",
+    "measure:domain:br-hashtags.com",
+    "dns:domain:br-travels.com",
+    "measure:domain:br-travels.com",
+    "dns:domain:brand-tech.net",
+    "measure:domain:brand-tech.net",
+    "dns:domain:breachresonate.com",
+    "measure:domain:breachresonate.com",
+    "dns:domain:breakfastisgood.com",
+    "measure:domain:breakfastisgood.com",
+    "dns:domain:breaking-extranews.online",
+    "measure:domain:breaking-extranews.online",
+    "dns:domain:breaking-news.co",
+    "measure:domain:breaking-news.co",
+    "dns:domain:breakingnewsasia.com",
+    "dns:domain:breakthenews.net",
+    "measure:domain:breakthenews.net",
+    "dns:domain:breechesgem.com",
+    "measure:domain:breechesgem.com",
+    "dns:domain:brewingblitz.net",
+    "measure:domain:brewingblitz.net",
+    "dns:domain:bridgedpipe.link",
+    "measure:domain:bridgedpipe.link",
+    "dns:domain:brightnights.in",
+    "measure:domain:brightnights.in",
+    "dns:domain:brighttooth.net",
+    "measure:domain:brighttooth.net",
+    "dns:domain:bringretool.com",
+    "measure:domain:bringretool.com",
+    "dns:domain:broadbandrekindle.com",
+    "measure:domain:broadbandrekindle.com",
+    "dns:domain:broadsideriveting.com",
+    "measure:domain:broadsideriveting.com",
+    "dns:domain:broomthigh.net",
+    "measure:domain:broomthigh.net"
   ],
   "confirmed_sources": {
     "added": 0,
@@ -281,11 +259,315 @@
   "errors": [
     {
       "error": "ValueError",
-      "query": "measure:domain:6947y.top"
+      "query": "measure:domain:67017.club"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:bowlingdown.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:bowlingshoein.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:boxes-mix.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:boxmaster.org"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:boxpearl.eu"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:boysrbabies.co"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:br-hashtags.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:br-travels.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:brand-tech.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:breachresonate.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:breakfastisgood.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:breaking-extranews.online"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:breaking-news.co"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:breakingnewsasia.com"
     },
     {
       "error": "ValueError",
-      "query": "measure:domain:67017.club"
+      "query": "measure:domain:breakingnewsasia.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:breakthenews.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:breechesgem.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:brewingblitz.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:bridgedpipe.link"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:brightnights.in"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:brighttooth.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:bringretool.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:broadbandrekindle.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:broadsideriveting.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:broomthigh.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:barricadelunchroom.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:bashchivalry.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:basicallyhandrail.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:basilunfailing.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:basketballreviews.org"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:basketcase.uk"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:bbc-africa.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:bbc.bio"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:bbc.tf"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:bbcsworld.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:bdaynotes.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:beachplay.in"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:beaconzero.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:beanbounce.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:bearingglitter.org"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:beautifulhousesaroundme.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:becomeiguana.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:beethoventopsymphonies.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:behindaquarium.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:bellsnature.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:benjamin-taganga.info"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:bestadventures4u.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:bestcandyever.com"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:bestcandyever.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:bestday-sales.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:biscuit-taste.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:bit-li.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:bit-li.ws"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:bit-li.ws"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:bit-ly.link"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:bit-ly.org"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:bitanalysis.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:bitfadepens.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:bitforeat.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:bitlinkin.xyz"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:bitlly.live"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:bitlly.live"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:bitlyrs.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:bitsinflow.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:bitt.fi"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:bity.ws"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:bity.ws"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:bityl.me"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:biznetforum.eu"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:bl33pon6373.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:black-bricks.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:blackberry.org.mx"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:blacktrail.xyz"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:blackwhitebags.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:blastermaster.eu"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:blcheck.utensils.pro"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:blendavenue.net"
     },
     {
       "error": "OSError",
@@ -386,198 +668,6 @@
     {
       "error": "OSError",
       "query": "ct:domain:bluewaterwaves.net"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:badgecoexist.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:badgeensure.net"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:badnessbackdrop.net"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:badnesswobble.org"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:badoo-account-security.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:bagfulbunkmate.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:baggiedrivable.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:bahrainsms.co"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:bakeryanatomist.net"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:bakeshopslashing.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:balancewreckpoint.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:banca-movil.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:banishheap.net"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:bank-alahly.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:bankportal.net"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:banneruniverse.net"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:bansheeroundness.link"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:bansheestatue.net"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:bantervisor.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:baramije.net"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:barbecueslacked.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:barberstorable.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:bargainservice.online"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:barricadedreadlock.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:bestfoods.co"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:bestfriendneedshelp.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:bestgeometry.org"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:bestgreenblog.org"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:bestheadphones4u.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:besthotelsaroundme.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:bestperfumesnow.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:bestpresents4all.net"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:bestsalesaroundme.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:bestsflix.net"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:beststores4u.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:bestsushiever.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:better-deal.info"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:betterapplesearch.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:betterhandsblack.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:bi.tly.gr.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:bi.tly.link"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:biceptech.org"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:bicyclerentalnow.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:biggunsarefun.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:bigseatsout.net"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:billednorth.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:bincoupon.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:birdbathmorning.com"
     }
   ],
   "limits": {
@@ -586,10 +676,10 @@
     "max_seed_domains": 24,
     "probe_path": "/"
   },
-  "observed_at": "2026-12-13T22:19:34.258196+00:00",
-  "pending_tasks": 103,
+  "observed_at": "2026-12-15T02:49:38.715274+00:00",
+  "pending_tasks": 127,
   "providers": {
-    "at": "2026-12-13T20:30:27.971470+00:00",
+    "at": "2026-12-14T23:36:35.140517+00:00",
     "blocked": {},
     "calls": {
       "censys": 2,
@@ -685,15 +775,15 @@
       },
       {
         "action": "search",
-        "error": null,
+        "error": "TimeoutError",
         "provider": "urlscan",
-        "status": 200
+        "status": 0
       },
       {
         "action": "search",
-        "error": null,
+        "error": "TimeoutError",
         "provider": "urlscan",
-        "status": 200
+        "status": 0
       },
       {
         "action": "search",
@@ -918,7 +1008,7 @@
         "status": 404
       }
     ],
-    "generated_at": "2026-12-13T20:24:46.030460+00:00",
+    "generated_at": "2026-12-14T23:30:25.240048+00:00",
     "queued_urlscan": {
       "adfection": {
         "cached": 0,
@@ -960,8 +1050,8 @@
     "cooldown": 103,
     "ct_provider_deferred": 0,
     "next_run": 0,
-    "stopped": 1503,
-    "urlscan_waiting": 0
+    "stopped": 1528,
+    "urlscan_waiting": 24
   },
   "status": "partial"
 }
