@@ -1,249 +1,78 @@
 {
-  "candidate_count": 798,
+  "candidate_count": 810,
   "completed_queries": [
     "news:https://securitylab.amnesty.org/feed/",
     "news:https://citizenlab.ca/feed/",
+    "measure:domain:020tt.com",
     "dns:domain:020tt.com",
+    "measure:domain:028tt.com",
     "dns:domain:028tt.com",
     "dns:domain:22bb.app",
-    "dns:domain:0.hiu33.workers.dev",
-    "measure:domain:0.hiu33.workers.dev",
-    "dns:domain:0088betb.com",
-    "measure:domain:0088betb.com",
-    "dns:domain:10-zy-ypsp.mjuygb67.workers.dev",
-    "measure:domain:10-zy-ypsp.mjuygb67.workers.dev",
-    "dns:domain:10-zy-yx.mjuygb67.workers.dev",
-    "measure:domain:10-zy-yx.mjuygb67.workers.dev",
-    "dns:domain:100yo.cn",
-    "measure:domain:100yo.cn",
-    "dns:domain:10655889.com",
-    "measure:domain:10655889.com",
-    "dns:domain:11-js-spyp.mjuygb67.workers.dev",
-    "measure:domain:11-js-spyp.mjuygb67.workers.dev",
-    "dns:domain:11-js-yx.mjuygb67.workers.dev",
-    "measure:domain:11-js-yx.mjuygb67.workers.dev",
-    "dns:domain:11tbet12r.top",
-    "measure:domain:11tbet12r.top",
-    "dns:domain:1200winfc.com",
-    "measure:domain:1200winfc.com",
-    "dns:domain:123-dzo.123dzocasinobet.com",
-    "measure:domain:123-dzo.123dzocasinobet.com",
-    "dns:domain:123.yansariel.cc.cd",
-    "measure:domain:123.yansariel.cc.cd",
-    "dns:domain:123dzocasinobet.com",
-    "measure:domain:123dzocasinobet.com",
-    "dns:domain:12uu88.app",
-    "measure:domain:12uu88.app",
-    "dns:domain:158bit.net",
-    "measure:domain:158bit.net",
-    "dns:domain:1777betfb.com",
-    "measure:domain:1777betfb.com",
-    "dns:domain:192168o1.cc",
-    "measure:domain:192168o1.cc",
-    "dns:domain:1ban.cc",
-    "measure:domain:1ban.cc",
-    "dns:domain:1lott.cloud",
-    "measure:domain:1lott.cloud",
-    "dns:domain:1naya.cn",
-    "measure:domain:1naya.cn",
-    "dns:domain:1router.com",
-    "measure:domain:1router.com",
     "dns:domain:1win-1.cl",
-    "dns:domain:1win-eeh.top",
-    "measure:domain:1win-eeh.top",
     "dns:domain:1xy.eternalspark.xyz",
-    "dns:domain:2-yd-yx.mjuygb67.workers.dev",
-    "measure:domain:2-yd-yx.mjuygb67.workers.dev",
-    "dns:domain:20230814.inkyiyo.workers.dev",
-    "measure:domain:20230814.inkyiyo.workers.dev",
     "dns:domain:2025eaca.com",
-    "dns:domain:20bgd11.com",
-    "measure:domain:20bgd11.com",
-    "dns:domain:2144z.tv",
-    "measure:domain:2144z.tv",
-    "dns:domain:2233.inkyiyo.workers.dev",
-    "measure:domain:2233.inkyiyo.workers.dev",
-    "dns:domain:22999908.com",
-    "measure:domain:22999908.com",
-    "dns:domain:22ccbets.com",
-    "measure:domain:22ccbets.com",
-    "dns:domain:22job.pro",
-    "measure:domain:22job.pro",
-    "dns:domain:23.people-people.app",
-    "measure:domain:23.people-people.app",
-    "dns:domain:247stats.com",
-    "measure:domain:247stats.com",
-    "dns:domain:2647montereyblvd.com",
-    "measure:domain:2647montereyblvd.com",
-    "dns:domain:2663.casino",
-    "measure:domain:2663.casino",
     "dns:domain:2d3.xyz",
-    "dns:domain:2treehousellc-com.sitessmith.com",
-    "measure:domain:2treehousellc-com.sitessmith.com",
-    "dns:domain:33033688.com",
-    "measure:domain:33033688.com",
     "dns:domain:33jl.app",
-    "dns:domain:33rr.22bb.app",
-    "measure:domain:33rr.22bb.app",
-    "dns:domain:355betws.com",
-    "measure:domain:355betws.com",
-    "dns:domain:399bet33.com",
-    "measure:domain:399bet33.com",
-    "dns:domain:399slots.lat",
-    "measure:domain:399slots.lat",
-    "dns:domain:3fun.club",
-    "measure:domain:3fun.club",
-    "dns:domain:4000135800.com",
-    "measure:domain:4000135800.com",
     "dns:domain:443809.cc",
-    "dns:domain:44rrapk.com",
-    "measure:domain:44rrapk.com",
-    "dns:domain:4bdt99.cam",
-    "measure:domain:4bdt99.cam",
-    "dns:domain:4m7x9b.com",
-    "measure:domain:4m7x9b.com",
     "dns:domain:4sk.eternalspark.xyz",
     "dns:domain:4tb.eternalspark.xyz",
-    "dns:domain:5-cn-yx.mjuygb67.workers.dev",
-    "measure:domain:5-cn-yx.mjuygb67.workers.dev",
-    "dns:domain:5-lr-yx.mjuygb67.workers.dev",
-    "measure:domain:5-lr-yx.mjuygb67.workers.dev",
-    "dns:domain:519897793.xyz",
-    "measure:domain:519897793.xyz",
-    "dns:domain:51qer.com",
-    "measure:domain:51qer.com",
-    "dns:domain:51shiping.net",
-    "measure:domain:51shiping.net",
-    "dns:domain:51xmmw.com",
-    "measure:domain:51xmmw.com",
     "dns:domain:547546.com",
-    "dns:domain:556bet-bonus.com",
-    "measure:domain:556bet-bonus.com",
-    "dns:domain:55clubs.link",
-    "measure:domain:55clubs.link",
-    "dns:domain:55rp66.com",
-    "measure:domain:55rp66.com",
-    "dns:domain:5c458.com",
-    "measure:domain:5c458.com",
-    "dns:domain:5pplegal.com",
-    "measure:domain:5pplegal.com",
-    "dns:domain:6-ss-ypsp.mjuygb67.workers.dev",
-    "measure:domain:6-ss-ypsp.mjuygb67.workers.dev",
-    "dns:domain:6-ss-yx.mjuygb67.workers.dev",
-    "measure:domain:6-ss-yx.mjuygb67.workers.dev",
-    "dns:domain:6019222.com",
-    "measure:domain:6019222.com",
-    "dns:domain:602340760.xyz",
-    "measure:domain:602340760.xyz",
-    "dns:domain:64phmajesty.xyz",
-    "measure:domain:64phmajesty.xyz",
-    "dns:domain:656737.com",
-    "measure:domain:656737.com",
     "dns:domain:67017.club",
-    "dns:domain:67h225.com",
-    "measure:domain:67h225.com",
     "dns:domain:6947y.top",
-    "dns:domain:69k5057q0r.519897793.xyz",
-    "measure:domain:69k5057q0r.519897793.xyz",
-    "dns:domain:6guacm32mz.519897793.xyz",
-    "measure:domain:6guacm32mz.519897793.xyz",
-    "dns:domain:6nchain.cn",
-    "measure:domain:6nchain.cn",
     "dns:domain:6nu.eternalspark.xyz",
-    "dns:domain:70dollar-30voucer.brotherseventcenter.com",
-    "measure:domain:70dollar-30voucer.brotherseventcenter.com",
-    "dns:domain:71902.com",
-    "measure:domain:71902.com",
-    "dns:domain:748392.vu",
-    "measure:domain:748392.vu",
-    "dns:domain:771287.com",
-    "measure:domain:771287.com",
-    "dns:domain:7777mr.com",
-    "measure:domain:7777mr.com",
-    "dns:domain:777hokigacor.xyz",
-    "measure:domain:777hokigacor.xyz",
-    "dns:domain:777ya.vu",
-    "measure:domain:777ya.vu",
-    "dns:domain:77win9loginvip.com",
-    "measure:domain:77win9loginvip.com",
     "dns:domain:783330.email",
-    "dns:domain:7a7777.net",
-    "measure:domain:7a7777.net",
-    "dns:domain:7k5f98qx6c.top",
-    "measure:domain:7k5f98qx6c.top",
-    "dns:domain:7q777.casino",
-    "measure:domain:7q777.casino",
-    "dns:domain:88ef3.cam",
-    "measure:domain:88ef3.cam",
     "dns:domain:89phpcom.com",
-    "dns:domain:89y.com.br",
-    "measure:domain:89y.com.br",
     "dns:domain:8be.eternalspark.xyz",
     "dns:domain:8el.eternalspark.xyz",
     "dns:domain:cpu20fk3p.dashboardprompt.com",
-    "dns:domain:flood.insurance.cablegirls.net",
-    "measure:domain:flood.insurance.cablegirls.net",
-    "dns:domain:hiu33.workers.dev",
-    "measure:domain:hiu33.workers.dev",
-    "dns:domain:insurance.cablegirls.net",
-    "measure:domain:insurance.cablegirls.net",
-    "dns:domain:life.insurance.beta.cablegirls.net",
-    "measure:domain:life.insurance.beta.cablegirls.net",
-    "dns:domain:rental.insurance.cablegirls.net",
-    "measure:domain:rental.insurance.cablegirls.net",
     "dns:domain:traff-https.hugedomains.com",
-    "dns:domain:www.unlockcredit.net",
-    "measure:domain:www.unlockcredit.net",
-    "dns:domain:your.insurance.beta.cablegirls.net",
-    "measure:domain:your.insurance.beta.cablegirls.net",
-    "dns:domain:commencebadge.com",
-    "measure:domain:commencebadge.com",
-    "dns:domain:commendparka.com",
-    "measure:domain:commendparka.com",
-    "dns:domain:commodityutopia.net",
-    "measure:domain:commodityutopia.net",
-    "dns:domain:commonprenatal.link",
-    "measure:domain:commonprenatal.link",
-    "dns:domain:commuteembattled.link",
-    "measure:domain:commuteembattled.link",
-    "dns:domain:companionexcavator.net",
-    "measure:domain:companionexcavator.net",
-    "dns:domain:companybreakfast.net",
-    "measure:domain:companybreakfast.net",
-    "dns:domain:compostdeflector.com",
-    "measure:domain:compostdeflector.com",
-    "dns:domain:comprisedplaypen.net",
-    "measure:domain:comprisedplaypen.net",
-    "dns:domain:computer-repair.org",
-    "measure:domain:computer-repair.org",
-    "dns:domain:computer-set.com",
-    "measure:domain:computer-set.com",
-    "dns:domain:concavefrozen.net",
-    "measure:domain:concavefrozen.net",
-    "dns:domain:concealquirk.com",
-    "measure:domain:concealquirk.com",
-    "dns:domain:conciergeduke.net",
-    "measure:domain:conciergeduke.net",
-    "dns:domain:concludealiens.net",
-    "measure:domain:concludealiens.net",
-    "dns:domain:condensevictory.com",
-    "measure:domain:condensevictory.com",
-    "dns:domain:conditionalcell.com",
-    "measure:domain:conditionalcell.com",
-    "dns:domain:conditiontray.net",
-    "measure:domain:conditiontray.net",
-    "dns:domain:conducivesquash.com",
-    "measure:domain:conducivesquash.com",
-    "dns:domain:conductorjaws.net",
-    "measure:domain:conductorjaws.net",
-    "dns:domain:coneremindful.link",
-    "measure:domain:coneremindful.link",
-    "dns:domain:conference-ballroom.com",
-    "measure:domain:conference-ballroom.com",
-    "dns:domain:confessplatter.net",
-    "measure:domain:confessplatter.net",
-    "dns:domain:confidentreplace.org",
-    "measure:domain:confidentreplace.org"
+    "dns:domain:confusedmachine.com",
+    "measure:domain:confusedmachine.com",
+    "dns:domain:confusingundermost.link",
+    "measure:domain:confusingundermost.link",
+    "dns:domain:conlnk.one",
+    "measure:domain:conlnk.one",
+    "dns:domain:connect-myaccount.com",
+    "dns:domain:connected-myaccount.com",
+    "measure:domain:connected-myaccount.com",
+    "dns:domain:connectedlimes.com",
+    "measure:domain:connectedlimes.com",
+    "dns:domain:connecting-to.com",
+    "measure:domain:connecting-to.com",
+    "dns:domain:connectivitycheck.live",
+    "measure:domain:connectivitycheck.live",
+    "dns:domain:connectivitycheck.online",
+    "measure:domain:connectivitycheck.online",
+    "dns:domain:connectivitychecker.com",
+    "measure:domain:connectivitychecker.com",
+    "dns:domain:consolevisa.com",
+    "measure:domain:consolevisa.com",
+    "dns:domain:contactblog.net",
+    "measure:domain:contactblog.net",
+    "dns:domain:contactcoliseum.com",
+    "measure:domain:contactcoliseum.com",
+    "dns:domain:contacting-customer.com",
+    "measure:domain:contacting-customer.com",
+    "dns:domain:containerspinner.net",
+    "measure:domain:containerspinner.net",
+    "dns:domain:content-blocking.net",
+    "measure:domain:content-blocking.net",
+    "dns:domain:contentlysandbank.com",
+    "measure:domain:contentlysandbank.com",
+    "dns:domain:contents-domain.com",
+    "measure:domain:contents-domain.com",
+    "dns:domain:contentsbycase.com",
+    "measure:domain:contentsbycase.com",
+    "dns:domain:contrascene.com",
+    "measure:domain:contrascene.com",
+    "dns:domain:convenefleshy.com",
+    "measure:domain:convenefleshy.com",
+    "dns:domain:convertedversion.com",
+    "measure:domain:convertedversion.com",
+    "dns:domain:cookiescom.com",
+    "measure:domain:cookiescom.com",
+    "dns:domain:cookiesoutthere.com",
+    "measure:domain:cookiesoutthere.com"
   ],
   "confirmed_sources": {
     "added": 0,
@@ -264,303 +93,311 @@
   "errors": [
     {
       "error": "ValueError",
-      "query": "dns:domain:7799betvip.com"
+      "query": "measure:domain:22bb.app"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:confusedmachine.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:confusingundermost.link"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:conlnk.one"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:connect-myaccount.com"
     },
     {
       "error": "ValueError",
-      "query": "dns:domain:888winsh.com"
+      "query": "measure:domain:connect-myaccount.com"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:commencebadge.com"
+      "query": "ct:domain:connected-myaccount.com"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:commendparka.com"
+      "query": "ct:domain:connectedlimes.com"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:commodityutopia.net"
+      "query": "ct:domain:connecting-to.com"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:commonprenatal.link"
+      "query": "ct:domain:connectivitycheck.live"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:commuteembattled.link"
+      "query": "ct:domain:connectivitycheck.online"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:companionexcavator.net"
+      "query": "ct:domain:connectivitychecker.com"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:companybreakfast.net"
+      "query": "ct:domain:consolevisa.com"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:compostdeflector.com"
+      "query": "ct:domain:contactblog.net"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:comprisedplaypen.net"
+      "query": "ct:domain:contactcoliseum.com"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:computer-repair.org"
+      "query": "ct:domain:contacting-customer.com"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:computer-set.com"
+      "query": "ct:domain:containerspinner.net"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:concavefrozen.net"
+      "query": "ct:domain:content-blocking.net"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:concealquirk.com"
+      "query": "ct:domain:contentlysandbank.com"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:conciergeduke.net"
+      "query": "ct:domain:contents-domain.com"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:concludealiens.net"
+      "query": "ct:domain:contentsbycase.com"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:condensevictory.com"
+      "query": "ct:domain:contrascene.com"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:conditionalcell.com"
+      "query": "ct:domain:convenefleshy.com"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:conditiontray.net"
+      "query": "ct:domain:convertedversion.com"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:conducivesquash.com"
+      "query": "ct:domain:cookiescom.com"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:conductorjaws.net"
+      "query": "ct:domain:cookiesoutthere.com"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:coneremindful.link"
+      "query": "ct:domain:claimsupreme.link"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:conference-ballroom.com"
+      "query": "ct:domain:clankingshowplace.org"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:confessplatter.net"
+      "query": "ct:domain:claspcrawling.net"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:confidentreplace.org"
+      "query": "ct:domain:claspmangle.net"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:chipp.pw"
+      "query": "ct:domain:classic-furnitures.com"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:chistedeldia.mx"
+      "query": "ct:domain:classicnames.eu"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:chiverelative.org"
+      "query": "ct:domain:classicwallets.eu"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:chocolateicecreamlovers.com"
+      "query": "ct:domain:classstylemap.com"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:chocollife.me"
+      "query": "ct:domain:clatterapplaud.com"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:chokingdastardly.com"
+      "query": "ct:domain:cleanmiddle.com"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:chooserencrypt.com"
+      "query": "ct:domain:clearblackpass.net"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:choosinggorgeous.org"
+      "query": "ct:domain:clearviewdirect.net"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:chormnet3.com"
+      "query": "ct:domain:click-grid.com"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:chosentabby.com"
+      "query": "ct:domain:click-grid.net"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:chrome-redirect.top"
+      "query": "ct:domain:click-grid.org"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:chubaka.org"
+      "query": "ct:domain:clickrighthere.online"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:chuggranddad.com"
+      "query": "ct:domain:clicktrack247.com"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:chummysimplify.net"
+      "query": "ct:domain:clients-access.com"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:chunkjawed.net"
+      "query": "ct:domain:climateyo-yo.net"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:cibofattoincasa.net"
+      "query": "ct:domain:clingcoleslaw.net"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:cilantrobriar.net"
+      "query": "ct:domain:clingdistill.net"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:circusjogger.net"
+      "query": "ct:domain:clobberagenda.com"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:citizenunsavory.com"
+      "query": "ct:domain:clockmarkcoffee.com"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:citroen.gr.com"
+      "query": "ct:domain:clockupdate.com"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:cityresolved.com"
+      "query": "ct:domain:cloningcommend.com"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:cityson.net"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:civilwackiness.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:ckforward.one"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:coffeespot.link"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:coffespots.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:cognitionsecurity.net"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:cognitivepanda.net"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:cogwheelgristle.link"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:coherencesector.net"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:coilrelax.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:collectedperky.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:collideretrain.net"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:collisionspirited.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:colonyaudacious.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:colorfulnotebooks.com"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:colorschoice.net"
-    },
-    {
-      "error": "OSError",
-      "query": "ct:domain:colorsoflife.online"
+      "query": "ct:domain:closefly.com"
     },
     {
       "error": "ValueError",
-      "query": "measure:domain:colorsoflife.online"
+      "query": "measure:domain:closefly.com"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:columbus-parking.com"
+      "query": "ct:domain:clothingunmindful.com"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:com-auth.site"
+      "query": "ct:domain:cloudads.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "dns:domain:cloudads.net"
+    },
+    {
+      "error": "ValueError",
+      "query": "measure:domain:cloudads.net"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:com-enter.site"
+      "query": "ct:domain:cloudbiggest.com"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:com-gm.site"
+      "query": "ct:domain:cloudstatistics.net"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:com-google.site"
+      "query": "ct:domain:cloudtimesync.com"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:com-reports.net"
+      "query": "ct:domain:cloudysystems.org"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:comacharcoal.com"
+      "query": "ct:domain:clubbedisolation.net"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:comericac.com"
+      "query": "ct:domain:clubloading.net"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:comfosleep.net"
+      "query": "ct:domain:clubmovistar.com"
     },
     {
       "error": "OSError",
-      "query": "ct:domain:comingricotta.com"
+      "query": "ct:domain:clubsforus.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:cnn-africa.co"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:cnn.gallery"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:cnn.gr.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:coasterjack.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:cobblebuttons.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:cobwebsixtieth.org"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:coco.cechire.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:coddurably.net"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:coerceunreal.com"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:coffecups.online"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:coffee2go.org"
+    },
+    {
+      "error": "OSError",
+      "query": "ct:domain:coffeedirectory.org"
     }
   ],
   "limits": {
@@ -569,10 +406,10 @@
     "max_seed_domains": 24,
     "probe_path": "/"
   },
-  "observed_at": "2026-12-28T17:17:19.600000+00:00",
-  "pending_tasks": 356,
+  "observed_at": "2026-12-29T15:28:41.733850+00:00",
+  "pending_tasks": 351,
   "providers": {
-    "at": "2026-12-28T14:52:39.757484+00:00",
+    "at": "2026-12-29T13:59:35.373448+00:00",
     "blocked": {
       "urlscan": "http-401"
     },
@@ -604,7 +441,7 @@
         "status": 404
       }
     ],
-    "generated_at": "2026-12-28T14:52:22.659097+00:00",
+    "generated_at": "2026-12-29T13:59:19.882110+00:00",
     "queued_urlscan": {
       "adfection": {
         "cached": 0,
@@ -634,11 +471,11 @@
   ],
   "queue_state": {
     "budget_deferred": 0,
-    "cooldown": 103,
+    "cooldown": 74,
     "ct_provider_deferred": 0,
     "next_run": 0,
-    "stopped": 1855,
-    "urlscan_waiting": 253
+    "stopped": 1907,
+    "urlscan_waiting": 277
   },
   "status": "partial"
 }
